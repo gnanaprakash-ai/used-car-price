@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ledger — Used Car Price Predictor</title>
+<style>
+  :root{
+    --ink:#1b2430; --paper:#f6f3ec; --paper-2:#efe9dc; --rule:#d8d0bd;
+    --brass:#8a6d3b; --moss:#4f6d5a; --moss-light:#e4ebe6; --rust:#a94438;
+    --mono:'Courier New',ui-monospace,monospace; --serif:Georgia,'Times New Roman',serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 28px 80px;}
+  header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px double var(--ink);padding-bottom:14px;margin-bottom:30px;}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);margin:0 0 6px;}
+  h1{font-size:36px;margin:0;}
+  .note{font-family:var(--mono);font-size:11px;color:#6b6455;text-align:right;}
+  .intro{font-size:15px;color:#4a4437;max-width:60ch;margin-bottom:30px;line-height:1.55;}
+  .card{background:var(--paper-2);border:1px solid var(--rule);padding:26px;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .field{display:flex;flex-direction:column;gap:6px;}
+  label{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#6b6455;}
+  input,select{font-family:var(--serif);font-size:15px;padding:10px 12px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);}
+  button{margin-top:20px;width:100%;font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:var(--paper);border:none;padding:14px;cursor:pointer;}
+  button:hover{background:var(--moss);}
+  #result{display:none;margin-top:26px;}
+  .price{font-size:44px;font-weight:bold;color:var(--moss);}
+  .range{font-family:var(--mono);font-size:12px;color:#6b6455;}
+  .err{color:var(--rust);font-family:var(--mono);font-size:12px;margin-top:14px;display:none;}
+  .api-note{font-family:var(--mono);font-size:10.5px;color:#a39c8a;margin-top:30px;text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><p class="eyebrow">Random Forest · Regression</p><h1>Ledger</h1></div>
+    <div class="note">USED CAR<br>PRICE PREDICTOR</div>
+  </header>
+  <p class="intro">Enter a car's details below. This calls a Python/Flask backend running a Random Forest model trained on used-car listings.</p>
+
+  <div class="card">
+    <div class="grid">
+      <div class="field"><label>Brand</label><input id="brand" value="Toyota"></div>
+      <div class="field"><label>Model</label><input id="model" value="Corolla"></div>
+      <div class="field"><label>Year</label><input id="year" type="number" value="2019"></div>
+      <div class="field"><label>Mileage</label><input id="mileage" type="number" value="45000"></div>
+      <div class="field"><label>Fuel type</label>
+        <select id="fuel_type"><option>Petrol</option><option>Diesel</option><option>Electric</option><option>Hybrid</option></select>
+      </div>
+      <div class="field"><label>Transmission</label>
+        <select id="transmission"><option>Manual</option><option>Automatic</option></select>
+      </div>
+      <div class="field"><label>Owner count</label><input id="owner_count" type="number" value="1"></div>
+      <div class="field"><label>Engine size (L)</label><input id="engine_size" type="number" step="0.1" value="1.8"></div>
+    </div>
+    <button id="predictBtn">Predict price</button>
+    <div class="err" id="err"></div>
+    <div id="result">
+      <div class="price" id="price"></div>
+      <div class="range" id="range"></div>
+    </div>
+  </div>
+  <p class="api-note">Backend expected at http://localhost:5000 — run `python3 app.py` first.</p>
+</div>
+
+<script>
+const API_URL = "http://localhost:5000";
+
+document.getElementById('predictBtn').addEventListener('click', async () => {
+  const errEl = document.getElementById('err');
+  const resultEl = document.getElementById('result');
+  errEl.style.display = 'none';
+  resultEl.style.display = 'none';
+
+  const payload = {
+    brand: document.getElementById('brand').value,
+    model: document.getElementById('model').value,
+    year: parseInt(document.getElementById('year').value),
+    mileage: parseFloat(document.getElementById('mileage').value),
+    fuel_type: document.getElementById('fuel_type').value,
+    transmission: document.getElementById('transmission').value,
+    owner_count: parseInt(document.getElementById('owner_count').value),
+    engine_size: parseFloat(document.getElementById('engine_size').value),
+  };
+
+  try {
+    const res = await fetch(`${API_URL}/predict`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || 'Request failed');
+
+    document.getElementById('price').textContent = `$${data.predicted_price.toLocaleString()}`;
+    document.getElementById('range').textContent =
+      `80% range: $${data.price_range_80pct.low.toLocaleString()} – $${data.price_range_80pct.high.toLocaleString()}`;
+    resultEl.style.display = 'block';
+  } catch (e) {
+    errEl.textContent = `Error: ${e.message}. Is the Flask API running at ${API_URL}?`;
+    errEl.style.display = 'block';
+  }
+});
+</script>
+</body>
+</html>

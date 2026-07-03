@@ -1,0 +1,1501 @@
+brand,model,year,mileage,fuel_type,transmission,owner_count,engine_size,price
+Volkswagen,Passat,2022,46126,Diesel,Automatic,1,3.6,27240.0
+Hyundai,Elantra,2010,188244,Petrol,Automatic,1,1.6,800.0
+Hyundai,Creta,2019,79745,Petrol,Automatic,4,1.7,12210.0
+Maruti,Dzire,2019,84977,Diesel,Automatic,1,1.2,9270.0
+Hyundai,i20,2021,62328,Electric,Manual,1,0.0,17240.0
+Volkswagen,Passat,2015,138580,Petrol,Automatic,1,2.6,9180.0
+Honda,CR-V,2025,13749,Diesel,Automatic,3,1.3,31220.0
+Volkswagen,Passat,2015,150725,Electric,Automatic,4,0.0,10090.0
+Hyundai,Elantra,2020,66584,Petrol,Automatic,1,3.4,17570.0
+Toyota,Innova,2010,193692,Diesel,Automatic,3,3.6,3020.0
+Hyundai,Creta,2008,225437,Petrol,Manual,2,3.7,800.0
+Toyota,RAV4,2012,160529,Hybrid,Automatic,1,1.1,5930.0
+Volkswagen,Tiguan,2017,107521,Petrol,Manual,2,3.1,14500.0
+BMW,X1,2014,137532,Petrol,Automatic,3,3.4,21620.0
+Toyota,Corolla,2013,163701,Diesel,Manual,1,1.4,4210.0
+Toyota,RAV4,2008,209037,Petrol,Automatic,2,2.5,800.0
+Toyota,RAV4,2017,109719,Petrol,Automatic,2,2.1,10090.0
+Toyota,Camry,2019,75419,Petrol,Automatic,1,2.8,16510.0
+Honda,CR-V,2012,170704,Petrol,Automatic,1,2.7,6430.0
+Volkswagen,Passat,2018,94901,Petrol,Manual,4,2.2,15360.0
+Volkswagen,Passat,2023,49652,Electric,Manual,1,0.0,28710.0
+Ford,EcoSport,2014,148964,Petrol,Automatic,1,2.0,5600.0
+Toyota,Camry,2017,109819,Petrol,Automatic,2,1.7,12720.0
+Tesla,Model Y,2019,82824,Electric,Automatic,1,0.0,46230.0
+Ford,Mustang,2023,40941,Hybrid,Automatic,1,1.5,25120.0
+Maruti,Ertiga,2010,190856,Petrol,Automatic,1,4.0,800.0
+Hyundai,i20,2011,186159,Petrol,Manual,3,3.0,1520.0
+Toyota,Innova,2019,88316,Diesel,Automatic,4,2.5,14440.0
+Tesla,Model 3,2009,214915,Electric,Manual,3,0.0,12670.0
+Hyundai,i20,2023,27432,Petrol,Manual,3,3.9,22950.0
+BMW,5 Series,2010,196849,Diesel,Automatic,2,3.9,11360.0
+Hyundai,Verna,2008,221680,Petrol,Manual,2,2.7,800.0
+Tesla,Model Y,2022,48465,Electric,Automatic,3,0.0,59150.0
+Toyota,Innova,2008,201584,Petrol,Automatic,1,1.8,800.0
+Tesla,Model 3,2014,148567,Electric,Automatic,2,0.0,27580.0
+Tesla,Model Y,2019,84546,Electric,Automatic,1,0.0,45620.0
+Volkswagen,Vento,2024,16855,Petrol,Automatic,2,3.3,32020.0
+Hyundai,Elantra,2012,165003,Diesel,Automatic,2,1.4,1210.0
+Tesla,Model 3,2025,20384,Electric,Automatic,1,0.0,78760.0
+Hyundai,Creta,2012,182250,Petrol,Manual,1,3.7,2070.0
+Volkswagen,Vento,2023,38168,Petrol,Automatic,2,2.3,29990.0
+BMW,X1,2010,190100,Petrol,Manual,1,2.5,12970.0
+Volkswagen,Passat,2008,213404,Diesel,Automatic,1,3.8,2370.0
+Tesla,Model 3,2012,172542,Electric,Automatic,3,0.0,20400.0
+Hyundai,Elantra,2019,101064,Petrol,Automatic,3,2.2,10340.0
+Toyota,Innova,2017,103639,Petrol,Manual,1,2.9,11400.0
+Volkswagen,Polo,2015,122094,Petrol,Automatic,1,3.1,10810.0
+Honda,Civic,2018,90962,Hybrid,Automatic,1,3.3,17930.0
+Tesla,Model 3,2024,21057,Electric,Automatic,2,0.0,72270.0
+Volkswagen,Vento,2012,161099,Petrol,Automatic,1,2.6,6750.0
+Hyundai,Elantra,2020,69831,Hybrid,Manual,4,3.9,16260.0
+Ford,Fiesta,2022,56988,Petrol,Manual,1,3.8,23130.0
+Tesla,Model 3,2014,138406,Electric,Manual,2,0.0,26260.0
+BMW,X1,2018,103111,Diesel,Automatic,3,3.5,35070.0
+Maruti,Swift,2015,128231,Petrol,Automatic,1,4.0,6510.0
+Tesla,Model 3,2008,218319,Electric,Automatic,2,0.0,10860.0
+Hyundai,Creta,2019,81581,Diesel,Automatic,1,1.2,13470.0
+Hyundai,Elantra,2016,115682,Diesel,Automatic,1,1.2,7130.0
+Toyota,Camry,2013,140826,Electric,Automatic,1,0.0,8120.0
+BMW,X1,2012,162385,Petrol,Automatic,4,3.1,15310.0
+Ford,Mustang,2018,95112,Petrol,Automatic,2,1.8,12920.0
+Hyundai,Elantra,2015,116698,Petrol,Automatic,3,3.1,8150.0
+BMW,3 Series,2021,73477,Petrol,Automatic,3,1.2,42250.0
+Maruti,Baleno,2020,71136,Petrol,Automatic,4,2.1,11920.0
+Honda,City,2024,11244,Electric,Automatic,1,0.0,29780.0
+Maruti,Ertiga,2024,25331,Diesel,Automatic,2,3.3,20940.0
+Ford,Focus,2021,53023,Petrol,Manual,3,3.3,17900.0
+Honda,CR-V,2015,142203,Petrol,Automatic,1,3.4,9460.0
+Hyundai,i20,2024,29163,Petrol,Manual,2,1.6,23840.0
+Maruti,Ertiga,2009,194533,Petrol,Automatic,3,2.0,800.0
+Maruti,Swift,2022,34372,Petrol,Automatic,1,3.9,17440.0
+BMW,5 Series,2020,75880,Petrol,Automatic,1,2.8,40360.0
+Ford,Fiesta,2023,41978,Diesel,Manual,1,3.0,23270.0
+Honda,Civic,2012,168406,Petrol,Manual,2,2.1,2590.0
+Maruti,Baleno,2024,18402,Diesel,Automatic,3,3.8,20800.0
+BMW,3 Series,2011,175755,Electric,Automatic,1,0.0,14650.0
+Maruti,Baleno,2021,64612,Diesel,Automatic,2,2.6,14000.0
+BMW,5 Series,2013,149949,Diesel,Manual,1,2.0,17340.0
+Volkswagen,Vento,2019,66586,Petrol,Manual,2,2.4,17710.0
+Hyundai,Verna,2009,187939,Diesel,Automatic,1,3.7,2780.0
+Tesla,Model Y,2020,67063,Electric,Manual,1,0.0,48960.0
+Maruti,Dzire,2016,122163,Petrol,Automatic,1,2.2,5660.0
+Hyundai,Verna,2011,194361,Petrol,Automatic,3,3.2,880.0
+Ford,Mustang,2020,65893,Diesel,Manual,2,1.7,14170.0
+Volkswagen,Polo,2021,59471,Petrol,Automatic,2,1.2,20620.0
+Honda,CR-V,2017,113012,Diesel,Automatic,1,1.4,11110.0
+Toyota,Corolla,2016,105838,Diesel,Automatic,3,3.5,11330.0
+Hyundai,Creta,2021,55932,Hybrid,Automatic,3,3.2,18390.0
+Hyundai,Elantra,2015,136128,Electric,Automatic,1,0.0,8290.0
+Ford,EcoSport,2021,57838,Diesel,Manual,3,2.3,18710.0
+Maruti,Ertiga,2013,141112,Diesel,Automatic,1,2.6,4520.0
+BMW,X3,2015,133321,Diesel,Manual,1,1.4,23740.0
+Volkswagen,Tiguan,2008,212100,Diesel,Automatic,1,1.7,800.0
+Volkswagen,Polo,2011,177219,Diesel,Automatic,3,1.3,3630.0
+Hyundai,i20,2022,54055,Diesel,Manual,2,2.9,18660.0
+Ford,Mustang,2011,170577,Diesel,Automatic,1,1.9,2110.0
+Ford,Mustang,2020,78942,Petrol,Manual,2,1.3,13440.0
+Tesla,Model Y,2012,161676,Electric,Automatic,2,0.0,21630.0
+Honda,Civic,2021,52083,Hybrid,Automatic,4,3.5,22620.0
+Maruti,Dzire,2008,202460,Hybrid,Automatic,1,2.0,800.0
+Hyundai,i20,2016,107554,Petrol,Automatic,3,2.8,6450.0
+Ford,Mustang,2014,152310,Petrol,Manual,1,1.7,3870.0
+Honda,Civic,2024,21848,Petrol,Automatic,1,4.0,29400.0
+Toyota,RAV4,2008,226797,Petrol,Manual,1,2.4,800.0
+Toyota,Corolla,2023,33960,Diesel,Manual,2,2.3,26740.0
+Honda,Accord,2013,151458,Diesel,Manual,2,1.8,4770.0
+Ford,Fiesta,2009,207882,Petrol,Manual,2,1.1,800.0
+Volkswagen,Tiguan,2015,136003,Petrol,Automatic,1,1.3,8290.0
+Tesla,Model Y,2021,46453,Electric,Automatic,1,0.0,55500.0
+Honda,City,2008,218609,Petrol,Manual,1,3.7,800.0
+Volkswagen,Polo,2018,83546,Petrol,Manual,2,2.2,16010.0
+Maruti,Swift,2009,205331,Hybrid,Manual,4,2.4,800.0
+Tesla,Model 3,2025,14462,Electric,Manual,2,0.0,76880.0
+Volkswagen,Polo,2018,98378,Petrol,Manual,2,3.5,16460.0
+Tesla,Model 3,2017,111266,Electric,Automatic,2,0.0,35590.0
+Honda,CR-V,2017,115291,Petrol,Manual,1,2.9,11130.0
+BMW,X1,2017,111068,Hybrid,Automatic,1,1.5,29200.0
+Ford,Focus,2011,178199,Diesel,Manual,3,3.2,3000.0
+Tesla,Model 3,2009,189961,Electric,Manual,2,0.0,13150.0
+Ford,EcoSport,2018,98996,Electric,Automatic,1,0.0,12690.0
+Toyota,Corolla,2015,126984,Diesel,Automatic,1,3.5,12520.0
+BMW,X3,2019,81537,Hybrid,Manual,3,3.9,38810.0
+Toyota,Camry,2024,27041,Petrol,Automatic,3,3.0,28980.0
+Maruti,Ertiga,2013,166838,Hybrid,Automatic,1,3.0,4620.0
+Tesla,Model Y,2023,38172,Electric,Automatic,3,0.0,64730.0
+Maruti,Dzire,2014,153032,Petrol,Automatic,3,2.0,1720.0
+Honda,City,2024,17153,Diesel,Manual,3,2.6,30730.0
+Honda,City,2019,100339,Diesel,Automatic,2,2.6,16510.0
+BMW,5 Series,2019,84658,Petrol,Manual,3,3.4,38260.0
+Volkswagen,Vento,2024,31358,Petrol,Automatic,4,3.3,31080.0
+Toyota,RAV4,2014,143929,Diesel,Automatic,1,3.6,8990.0
+Honda,Accord,2012,167722,Petrol,Manual,1,3.0,4480.0
+Hyundai,Verna,2012,175874,Diesel,Manual,3,2.4,1340.0
+BMW,5 Series,2014,145331,Hybrid,Manual,2,2.5,22410.0
+Honda,City,2009,208122,Petrol,Manual,1,2.6,800.0
+Hyundai,Creta,2024,30367,Petrol,Manual,1,3.4,25510.0
+Maruti,Swift,2022,46935,Petrol,Automatic,1,1.8,15990.0
+BMW,3 Series,2010,196347,Hybrid,Automatic,2,1.3,12770.0
+Tesla,Model Y,2022,46116,Electric,Manual,2,0.0,59990.0
+BMW,X3,2023,35868,Diesel,Manual,1,2.8,57120.0
+Honda,City,2015,136671,Diesel,Automatic,2,3.0,9230.0
+Toyota,RAV4,2023,44533,Diesel,Automatic,2,3.3,27610.0
+Volkswagen,Polo,2018,91664,Hybrid,Automatic,3,1.0,16460.0
+Honda,Accord,2020,78542,Diesel,Manual,4,2.9,16050.0
+Volkswagen,Vento,2020,73995,Diesel,Manual,4,2.0,20160.0
+Hyundai,Verna,2012,164428,Petrol,Automatic,1,3.1,4010.0
+Maruti,Swift,2017,124163,Diesel,Manual,2,2.2,5030.0
+BMW,X1,2008,221856,Petrol,Automatic,1,1.8,7990.0
+BMW,X3,2024,34389,Petrol,Automatic,1,3.5,61910.0
+Volkswagen,Vento,2018,94220,Petrol,Automatic,3,2.3,14390.0
+Ford,Mustang,2013,147067,Diesel,Automatic,2,3.2,5110.0
+Ford,Mustang,2024,23342,Diesel,Manual,4,1.6,24950.0
+Toyota,Corolla,2015,137141,Diesel,Automatic,1,1.1,9420.0
+Hyundai,Creta,2010,180590,Petrol,Automatic,2,1.7,800.0
+Hyundai,Verna,2009,201784,Diesel,Manual,1,2.2,800.0
+Maruti,Dzire,2013,158977,Petrol,Automatic,1,2.4,2480.0
+Tesla,Model 3,2024,21413,Electric,Manual,1,0.0,72390.0
+Hyundai,Elantra,2008,217667,Diesel,Manual,1,2.1,800.0
+Toyota,Corolla,2014,151911,Petrol,Automatic,1,1.5,6880.0
+Toyota,Innova,2018,109613,Petrol,Automatic,2,1.9,14300.0
+Hyundai,Elantra,2015,140396,Diesel,Automatic,1,3.7,8000.0
+Hyundai,Creta,2010,205485,Petrol,Manual,2,3.0,800.0
+Toyota,Corolla,2021,64949,Petrol,Manual,1,2.7,21290.0
+Honda,City,2012,158977,Hybrid,Automatic,2,1.2,5500.0
+Volkswagen,Tiguan,2008,215265,Electric,Manual,3,0.0,800.0
+BMW,X3,2019,91618,Diesel,Automatic,2,1.1,39230.0
+Honda,CR-V,2011,166936,Hybrid,Automatic,2,3.7,5530.0
+Hyundai,Verna,2020,77994,Diesel,Automatic,1,2.8,15770.0
+Honda,CR-V,2021,59795,Hybrid,Manual,1,3.6,23900.0
+Volkswagen,Vento,2014,141100,Petrol,Automatic,4,1.8,6100.0
+BMW,3 Series,2008,215624,Diesel,Manual,1,1.2,6920.0
+Maruti,Ertiga,2017,106692,Petrol,Automatic,2,3.8,7280.0
+Toyota,Innova,2018,105716,Diesel,Automatic,3,2.8,14080.0
+Volkswagen,Vento,2019,74101,Diesel,Manual,1,1.3,18170.0
+Toyota,Corolla,2021,75773,Diesel,Manual,1,2.0,19410.0
+BMW,3 Series,2014,160706,Diesel,Automatic,1,1.1,20010.0
+BMW,X3,2023,32844,Hybrid,Automatic,2,1.5,56040.0
+Maruti,Swift,2022,47752,Petrol,Automatic,2,3.6,17960.0
+Tesla,Model 3,2019,88944,Electric,Manual,3,0.0,44290.0
+Tesla,Model 3,2016,128041,Electric,Manual,2,0.0,32110.0
+BMW,X1,2016,127211,Petrol,Automatic,3,2.0,25900.0
+BMW,X1,2008,205775,Petrol,Automatic,2,2.2,6310.0
+Toyota,Corolla,2024,24333,Diesel,Automatic,1,2.9,29570.0
+Honda,Accord,2016,100004,Petrol,Automatic,1,2.0,13560.0
+Hyundai,i20,2009,184668,Diesel,Manual,2,3.2,800.0
+Hyundai,Verna,2018,93978,Petrol,Manual,3,1.2,9890.0
+BMW,3 Series,2009,220393,Petrol,Automatic,3,2.6,8630.0
+Tesla,Model Y,2017,100082,Electric,Automatic,1,0.0,38930.0
+Toyota,Camry,2018,91677,Petrol,Automatic,1,3.4,16160.0
+BMW,5 Series,2011,176306,Petrol,Manual,2,1.3,13150.0
+BMW,X1,2016,116296,Diesel,Automatic,3,3.3,27260.0
+Toyota,Camry,2012,171484,Petrol,Automatic,3,3.3,5160.0
+Honda,Civic,2025,11357,Petrol,Manual,2,1.5,30810.0
+BMW,X1,2010,187540,Diesel,Automatic,2,2.5,11080.0
+Honda,CR-V,2010,177054,Diesel,Automatic,2,1.0,800.0
+Tesla,Model Y,2021,64551,Electric,Manual,1,0.0,56070.0
+Maruti,Ertiga,2015,118502,Diesel,Automatic,1,2.9,5170.0
+BMW,3 Series,2009,193237,Diesel,Manual,2,3.0,10940.0
+Hyundai,i20,2010,180003,Petrol,Manual,4,2.3,800.0
+Hyundai,Elantra,2019,94489,Petrol,Automatic,1,2.2,13850.0
+Maruti,Swift,2023,35839,Petrol,Manual,1,1.4,16010.0
+Ford,Mustang,2012,174184,Diesel,Automatic,1,1.8,2130.0
+Tesla,Model 3,2008,206094,Electric,Automatic,1,0.0,12070.0
+Hyundai,i20,2025,2237,Petrol,Manual,2,3.5,27020.0
+Maruti,Dzire,2011,182922,Hybrid,Manual,2,2.2,1150.0
+Hyundai,Verna,2024,31352,Petrol,Automatic,3,3.4,24250.0
+Tesla,Model 3,2021,50496,Electric,Manual,2,0.0,54590.0
+Honda,Accord,2025,11799,Diesel,Automatic,2,3.3,33460.0
+BMW,X3,2010,185603,Hybrid,Automatic,1,2.5,14130.0
+Volkswagen,Passat,2020,57580,Diesel,Automatic,2,2.3,20850.0
+Hyundai,Verna,2013,142748,Petrol,Manual,1,2.7,5620.0
+Honda,Accord,2009,192032,Diesel,Automatic,1,1.5,1600.0
+BMW,3 Series,2021,60125,Petrol,Automatic,4,3.4,45400.0
+Volkswagen,Passat,2011,169064,Diesel,Automatic,1,2.2,4700.0
+Maruti,Dzire,2012,163462,Petrol,Automatic,1,3.4,1810.0
+BMW,5 Series,2014,147329,Diesel,Manual,1,1.2,21070.0
+Tesla,Model Y,2024,8318,Electric,Manual,3,0.0,74060.0
+Volkswagen,Polo,2011,188732,Hybrid,Manual,2,3.6,5460.0
+Honda,Civic,2017,102647,Hybrid,Automatic,2,2.3,14880.0
+BMW,3 Series,2017,112705,Hybrid,Manual,1,2.2,31540.0
+Maruti,Ertiga,2024,14469,Diesel,Manual,2,2.5,19290.0
+BMW,X3,2020,80744,Petrol,Automatic,1,1.1,40960.0
+Hyundai,i20,2015,141603,Petrol,Manual,2,1.6,4240.0
+Ford,Fiesta,2012,166992,Diesel,Automatic,1,2.5,3520.0
+Toyota,RAV4,2015,121979,Diesel,Automatic,1,2.8,10060.0
+Maruti,Swift,2016,117531,Hybrid,Automatic,1,2.4,8240.0
+Honda,Accord,2020,76306,Diesel,Automatic,1,2.0,19650.0
+Tesla,Model Y,2016,106098,Electric,Manual,2,0.0,31680.0
+Maruti,Ertiga,2019,73275,Petrol,Automatic,3,3.6,12000.0
+Toyota,Innova,2016,122979,Diesel,Automatic,1,1.2,11570.0
+Tesla,Model Y,2018,109839,Electric,Manual,1,0.0,40480.0
+BMW,X1,2025,15955,Petrol,Automatic,2,2.8,67540.0
+Tesla,Model 3,2014,142571,Electric,Automatic,1,0.0,28180.0
+Honda,CR-V,2015,142303,Petrol,Automatic,1,2.7,8520.0
+Tesla,Model Y,2014,136103,Electric,Automatic,2,0.0,28520.0
+Hyundai,Creta,2017,101720,Diesel,Manual,4,2.1,9530.0
+Ford,Mustang,2013,149462,Hybrid,Automatic,2,3.7,5610.0
+Ford,Fiesta,2012,164848,Diesel,Manual,1,2.2,2830.0
+Volkswagen,Passat,2021,65874,Diesel,Manual,1,2.5,21760.0
+Maruti,Baleno,2024,32540,Diesel,Manual,4,1.6,17480.0
+Hyundai,Elantra,2023,28978,Petrol,Manual,1,1.2,21520.0
+Hyundai,Verna,2022,39806,Hybrid,Automatic,2,3.4,24120.0
+Ford,EcoSport,2013,158430,Hybrid,Automatic,4,1.5,3030.0
+Ford,Focus,2020,68708,Diesel,Automatic,1,2.4,17960.0
+Hyundai,i20,2017,104105,Hybrid,Automatic,3,3.7,12600.0
+Tesla,Model 3,2011,182838,Electric,Automatic,1,0.0,17490.0
+Volkswagen,Passat,2011,172367,Petrol,Manual,2,3.9,3710.0
+Tesla,Model Y,2017,102257,Electric,Automatic,3,0.0,36740.0
+Ford,Mustang,2025,500,Hybrid,Manual,1,3.7,32100.0
+Honda,CR-V,2018,83499,Hybrid,Automatic,2,3.9,17180.0
+Honda,Civic,2010,181842,Diesel,Manual,3,3.9,1580.0
+BMW,3 Series,2008,221063,Petrol,Manual,2,2.6,6180.0
+BMW,3 Series,2009,205914,Petrol,Automatic,2,1.7,9980.0
+Honda,Civic,2017,111492,Petrol,Automatic,1,2.2,13130.0
+BMW,X1,2019,82536,Petrol,Automatic,1,3.4,40240.0
+Tesla,Model Y,2014,156662,Electric,Automatic,2,0.0,26400.0
+Volkswagen,Passat,2015,129116,Hybrid,Automatic,1,4.0,13970.0
+Honda,Civic,2009,204666,Petrol,Automatic,1,1.3,800.0
+Hyundai,Verna,2025,7781,Petrol,Automatic,1,2.1,26860.0
+Toyota,Innova,2012,174123,Diesel,Automatic,2,1.5,3330.0
+Hyundai,Creta,2019,90311,Petrol,Automatic,1,2.5,13460.0
+Hyundai,i20,2015,130403,Hybrid,Automatic,2,1.3,6370.0
+Tesla,Model 3,2019,75538,Electric,Automatic,2,0.0,46000.0
+Honda,CR-V,2013,159119,Hybrid,Automatic,1,1.1,5460.0
+Hyundai,Creta,2012,171870,Hybrid,Manual,1,3.3,4130.0
+Toyota,RAV4,2009,203270,Electric,Automatic,3,0.0,800.0
+Hyundai,Creta,2023,34088,Diesel,Automatic,1,2.0,22250.0
+Volkswagen,Vento,2018,103986,Diesel,Automatic,1,3.9,17290.0
+Ford,Focus,2023,39756,Petrol,Manual,4,1.2,19410.0
+Tesla,Model 3,2010,176511,Electric,Automatic,1,0.0,17000.0
+Ford,Focus,2021,65467,Diesel,Automatic,1,3.7,19800.0
+Ford,Focus,2013,154938,Diesel,Automatic,1,3.6,5660.0
+Tesla,Model Y,2010,191218,Electric,Automatic,1,0.0,17420.0
+Tesla,Model Y,2021,65675,Electric,Automatic,1,0.0,54960.0
+Ford,EcoSport,2017,108310,Diesel,Automatic,2,2.9,11830.0
+Toyota,Innova,2022,34398,Petrol,Manual,3,1.2,21960.0
+Toyota,RAV4,2021,67602,Diesel,Manual,3,1.6,20390.0
+Volkswagen,Passat,2024,30818,Petrol,Automatic,2,3.0,30740.0
+Tesla,Model Y,2012,170121,Electric,Automatic,3,0.0,20960.0
+Tesla,Model Y,2008,211856,Electric,Manual,3,0.0,10370.0
+Maruti,Dzire,2022,64841,Diesel,Automatic,2,2.8,14080.0
+BMW,X1,2011,185818,Diesel,Manual,4,1.8,11180.0
+Tesla,Model Y,2016,115018,Electric,Automatic,1,0.0,34370.0
+Toyota,Corolla,2019,82518,Diesel,Automatic,1,2.4,15750.0
+Ford,Mustang,2021,60659,Diesel,Manual,1,1.0,16040.0
+Maruti,Ertiga,2018,76925,Electric,Manual,1,0.0,8530.0
+Honda,City,2016,112910,Petrol,Manual,1,2.5,10750.0
+Toyota,RAV4,2020,78064,Diesel,Manual,1,2.2,17900.0
+Ford,Mustang,2015,119350,Hybrid,Automatic,3,3.9,11360.0
+Honda,Civic,2015,138485,Hybrid,Manual,1,3.6,11090.0
+Honda,Accord,2011,172894,Petrol,Automatic,1,3.3,4010.0
+Toyota,Innova,2022,58641,Diesel,Automatic,3,2.8,24210.0
+Maruti,Baleno,2016,115100,Diesel,Automatic,3,1.2,5190.0
+Tesla,Model Y,2015,134535,Electric,Automatic,1,0.0,32030.0
+Volkswagen,Polo,2022,32324,Petrol,Manual,2,3.0,26560.0
+Hyundai,i20,2018,88449,Petrol,Automatic,2,2.3,11020.0
+Honda,CR-V,2010,189127,Diesel,Automatic,3,1.0,800.0
+Ford,Focus,2011,169864,Petrol,Automatic,2,1.1,1180.0
+Toyota,Corolla,2022,58482,Petrol,Manual,1,1.2,22340.0
+Maruti,Dzire,2024,33776,Petrol,Automatic,2,2.7,18850.0
+Volkswagen,Passat,2024,24043,Petrol,Automatic,4,2.2,29740.0
+Ford,Fiesta,2018,81569,Petrol,Manual,3,1.3,10750.0
+Honda,CR-V,2012,168114,Diesel,Automatic,1,2.8,5510.0
+Maruti,Ertiga,2024,14448,Petrol,Manual,2,2.6,18950.0
+Maruti,Swift,2010,181908,Petrol,Manual,4,2.7,800.0
+Ford,Focus,2010,197048,Petrol,Automatic,2,1.9,800.0
+Maruti,Swift,2012,171640,Diesel,Manual,3,1.4,800.0
+Ford,Focus,2009,201105,Diesel,Automatic,2,1.8,800.0
+Maruti,Baleno,2019,76725,Hybrid,Automatic,2,2.5,11940.0
+Volkswagen,Vento,2011,175234,Petrol,Manual,2,2.5,4400.0
+Honda,Civic,2021,72140,Diesel,Automatic,3,2.4,21670.0
+Volkswagen,Polo,2015,136748,Hybrid,Automatic,2,3.8,9900.0
+Tesla,Model Y,2018,113917,Electric,Automatic,2,0.0,40820.0
+Hyundai,Creta,2016,115715,Petrol,Manual,1,3.2,9680.0
+Toyota,Corolla,2008,217444,Petrol,Manual,2,1.3,800.0
+Volkswagen,Polo,2009,198598,Petrol,Automatic,1,1.3,800.0
+Hyundai,i20,2020,66272,Diesel,Manual,3,1.7,14710.0
+Maruti,Ertiga,2009,196015,Petrol,Automatic,1,3.4,800.0
+Maruti,Ertiga,2014,144631,Diesel,Manual,2,2.1,2430.0
+Toyota,Corolla,2024,34405,Diesel,Automatic,2,2.9,28710.0
+Honda,Accord,2025,13892,Diesel,Automatic,2,1.4,32140.0
+Volkswagen,Passat,2025,4285,Petrol,Manual,1,1.3,34180.0
+Toyota,Camry,2025,5132,Petrol,Automatic,1,2.1,32890.0
+Ford,Focus,2009,202723,Petrol,Automatic,3,2.1,800.0
+Hyundai,Verna,2012,173904,Petrol,Manual,3,3.0,1770.0
+Volkswagen,Tiguan,2018,87556,Diesel,Automatic,1,3.3,18910.0
+Hyundai,i20,2017,115864,Petrol,Automatic,1,1.3,8740.0
+Tesla,Model Y,2010,201880,Electric,Manual,3,0.0,13730.0
+Tesla,Model 3,2016,126700,Electric,Automatic,2,0.0,34380.0
+Volkswagen,Polo,2020,82196,Petrol,Manual,1,2.9,20570.0
+BMW,X3,2015,140016,Diesel,Automatic,2,2.6,24840.0
+Volkswagen,Polo,2017,106171,Petrol,Manual,1,2.2,12400.0
+Toyota,Innova,2018,107295,Hybrid,Manual,1,1.8,13680.0
+Toyota,Innova,2019,89382,Petrol,Manual,1,1.8,15530.0
+Tesla,Model Y,2008,221029,Electric,Automatic,2,0.0,9790.0
+Tesla,Model 3,2011,182846,Electric,Automatic,2,0.0,18770.0
+Tesla,Model 3,2015,134496,Electric,Manual,2,0.0,29260.0
+BMW,X1,2019,84167,Petrol,Automatic,4,1.2,35950.0
+Toyota,Corolla,2019,80316,Diesel,Automatic,1,3.9,19420.0
+Tesla,Model Y,2011,170639,Electric,Manual,1,0.0,19050.0
+Hyundai,Creta,2022,51596,Petrol,Automatic,1,1.7,19410.0
+Tesla,Model Y,2008,203138,Electric,Automatic,2,0.0,11960.0
+BMW,5 Series,2012,170253,Diesel,Automatic,1,2.4,18270.0
+Ford,Fiesta,2013,152566,Petrol,Manual,4,1.6,2880.0
+Ford,Mustang,2023,23922,Petrol,Automatic,1,3.8,25560.0
+Volkswagen,Tiguan,2013,160389,Diesel,Automatic,3,3.8,7280.0
+Ford,EcoSport,2023,35320,Hybrid,Automatic,2,1.7,22970.0
+Toyota,RAV4,2014,148498,Diesel,Automatic,2,3.5,8770.0
+Hyundai,i20,2017,104080,Electric,Manual,2,0.0,10660.0
+Tesla,Model 3,2012,175070,Electric,Manual,1,0.0,19940.0
+Hyundai,i20,2009,198805,Hybrid,Manual,1,3.3,2310.0
+Ford,EcoSport,2024,33957,Petrol,Manual,1,3.5,24100.0
+Toyota,Camry,2020,75897,Hybrid,Manual,1,3.9,21210.0
+Maruti,Baleno,2020,75934,Petrol,Automatic,1,2.0,12950.0
+Ford,EcoSport,2020,83288,Petrol,Automatic,1,2.5,15980.0
+Hyundai,i20,2015,129070,Petrol,Manual,1,1.2,5900.0
+Volkswagen,Tiguan,2012,175195,Diesel,Manual,1,3.5,6510.0
+Honda,Civic,2024,19966,Diesel,Manual,1,3.3,29480.0
+Toyota,Corolla,2013,150147,Petrol,Automatic,1,1.7,4730.0
+Ford,Fiesta,2022,54495,Petrol,Manual,1,3.3,22080.0
+Honda,Accord,2012,164317,Diesel,Automatic,3,3.4,4280.0
+Volkswagen,Passat,2015,146417,Diesel,Manual,1,3.3,10560.0
+Toyota,Corolla,2018,99802,Diesel,Automatic,2,1.4,13460.0
+BMW,5 Series,2024,28853,Diesel,Automatic,3,3.1,61270.0
+Tesla,Model 3,2013,164699,Electric,Automatic,3,0.0,23740.0
+Toyota,Camry,2016,123516,Petrol,Manual,2,2.7,10460.0
+Volkswagen,Passat,2008,196519,Petrol,Automatic,3,1.0,800.0
+Ford,Mustang,2010,191517,Petrol,Automatic,1,3.1,2010.0
+Ford,Fiesta,2008,230553,Hybrid,Manual,3,1.5,800.0
+Tesla,Model Y,2010,195364,Electric,Automatic,3,0.0,14870.0
+Volkswagen,Passat,2019,92479,Petrol,Automatic,1,2.9,18980.0
+Ford,Fiesta,2023,30697,Hybrid,Automatic,1,1.1,23730.0
+BMW,X1,2012,177741,Petrol,Automatic,1,1.2,14120.0
+Ford,Focus,2025,8542,Petrol,Automatic,1,3.8,30140.0
+BMW,X3,2014,156162,Diesel,Manual,1,1.8,19750.0
+Honda,City,2017,111239,Hybrid,Manual,1,2.6,13350.0
+Hyundai,Creta,2016,105230,Diesel,Automatic,1,1.8,8640.0
+Honda,Accord,2010,193658,Petrol,Manual,2,1.2,800.0
+BMW,X1,2013,152791,Petrol,Automatic,1,2.7,21090.0
+BMW,5 Series,2010,207589,Petrol,Automatic,2,2.6,10400.0
+Ford,Mustang,2009,202280,Hybrid,Automatic,2,3.1,1800.0
+Toyota,Corolla,2008,213383,Petrol,Automatic,4,2.2,800.0
+BMW,5 Series,2017,107799,Diesel,Manual,2,2.0,31650.0
+Hyundai,Verna,2022,61996,Petrol,Automatic,2,1.7,19560.0
+Hyundai,i20,2015,131406,Diesel,Automatic,1,1.2,6460.0
+Honda,CR-V,2018,108919,Diesel,Automatic,1,3.9,16680.0
+Honda,Accord,2013,163333,Petrol,Automatic,1,2.5,5080.0
+Volkswagen,Passat,2021,48991,Petrol,Automatic,2,2.0,22640.0
+Hyundai,Elantra,2008,214153,Hybrid,Automatic,2,1.7,800.0
+Hyundai,Creta,2015,127603,Petrol,Automatic,1,1.1,7050.0
+Hyundai,Creta,2014,140055,Petrol,Automatic,2,1.8,6320.0
+Maruti,Swift,2023,42471,Diesel,Automatic,1,3.4,18920.0
+Toyota,Innova,2019,66841,Petrol,Automatic,1,3.5,18940.0
+Toyota,Corolla,2021,50835,Hybrid,Automatic,2,3.8,22640.0
+Toyota,Corolla,2016,122466,Petrol,Automatic,2,3.7,9570.0
+Hyundai,Verna,2023,27175,Diesel,Automatic,2,1.5,22390.0
+Maruti,Ertiga,2022,52956,Diesel,Automatic,2,3.4,16580.0
+Maruti,Baleno,2008,220580,Petrol,Automatic,1,2.9,800.0
+Ford,Mustang,2009,192979,Diesel,Automatic,1,3.9,1630.0
+Tesla,Model 3,2016,130733,Electric,Automatic,2,0.0,30910.0
+Volkswagen,Vento,2008,233890,Petrol,Manual,1,3.8,820.0
+Tesla,Model 3,2014,136033,Electric,Manual,1,0.0,27370.0
+Toyota,RAV4,2014,148298,Diesel,Automatic,3,3.0,8750.0
+Ford,EcoSport,2018,105955,Diesel,Manual,3,3.5,12450.0
+Ford,Mustang,2016,117105,Diesel,Automatic,1,1.0,9950.0
+Maruti,Baleno,2015,121294,Petrol,Manual,2,3.5,4920.0
+Hyundai,i20,2024,21641,Petrol,Manual,4,2.7,24380.0
+BMW,X1,2010,190505,Petrol,Manual,1,3.2,11340.0
+Honda,City,2018,98525,Hybrid,Manual,1,2.9,15880.0
+Honda,Civic,2022,59483,Petrol,Automatic,2,2.1,20250.0
+Tesla,Model Y,2024,29349,Electric,Manual,1,0.0,71130.0
+Hyundai,i20,2013,160331,Diesel,Automatic,2,3.7,6710.0
+BMW,3 Series,2017,101559,Petrol,Automatic,2,1.6,31360.0
+BMW,X1,2009,193021,Petrol,Automatic,1,3.1,11030.0
+Hyundai,Verna,2025,25045,Hybrid,Automatic,2,3.2,30730.0
+BMW,3 Series,2020,79186,Electric,Automatic,3,0.0,40570.0
+Honda,City,2022,53914,Electric,Automatic,1,0.0,24760.0
+Tesla,Model 3,2012,170797,Electric,Manual,1,0.0,18940.0
+Honda,CR-V,2013,169813,Petrol,Manual,1,3.0,5130.0
+Honda,Accord,2015,138054,Petrol,Automatic,3,4.0,10040.0
+Ford,EcoSport,2022,45632,Petrol,Manual,1,1.2,20420.0
+BMW,X1,2013,147746,Petrol,Automatic,1,2.5,20480.0
+Honda,City,2010,205071,Diesel,Automatic,4,3.3,2820.0
+Ford,Fiesta,2017,116436,Petrol,Automatic,1,2.1,10650.0
+Hyundai,i20,2012,176947,Hybrid,Automatic,2,2.8,4530.0
+Ford,Mustang,2018,97616,Electric,Manual,1,0.0,13490.0
+Ford,EcoSport,2016,126002,Petrol,Automatic,1,1.6,8990.0
+Maruti,Baleno,2025,16184,Diesel,Automatic,2,3.5,23570.0
+Maruti,Ertiga,2013,147174,Diesel,Automatic,2,1.8,1920.0
+Hyundai,Creta,2018,89540,Diesel,Manual,2,3.6,12690.0
+Tesla,Model Y,2018,101036,Electric,Manual,1,0.0,39920.0
+Volkswagen,Polo,2010,198930,Petrol,Manual,2,3.8,3790.0
+BMW,5 Series,2021,58353,Petrol,Manual,1,1.6,44250.0
+Honda,City,2025,9950,Petrol,Manual,4,3.3,30500.0
+Tesla,Model Y,2015,128708,Electric,Manual,2,0.0,28980.0
+BMW,5 Series,2017,104351,Petrol,Manual,1,3.4,31250.0
+Volkswagen,Vento,2013,155748,Hybrid,Manual,1,2.7,7290.0
+Tesla,Model Y,2012,162355,Electric,Automatic,1,0.0,22480.0
+Hyundai,Elantra,2024,36365,Petrol,Automatic,1,2.1,23220.0
+Maruti,Swift,2023,27367,Diesel,Automatic,1,1.4,17920.0
+BMW,3 Series,2016,99652,Hybrid,Manual,2,2.7,30920.0
+Maruti,Dzire,2014,146987,Petrol,Automatic,1,2.5,2710.0
+Tesla,Model 3,2020,74095,Electric,Automatic,2,0.0,49010.0
+Honda,Accord,2011,172973,Hybrid,Automatic,1,3.6,6920.0
+BMW,5 Series,2010,187613,Petrol,Manual,3,3.9,12620.0
+Tesla,Model Y,2013,151741,Electric,Manual,1,0.0,24630.0
+Toyota,RAV4,2012,162540,Petrol,Automatic,3,1.7,2750.0
+Maruti,Ertiga,2020,70821,Diesel,Automatic,1,1.8,11510.0
+Toyota,RAV4,2020,64507,Petrol,Automatic,1,3.7,19710.0
+Volkswagen,Polo,2024,34976,Diesel,Automatic,2,3.1,32280.0
+BMW,X3,2025,7205,Petrol,Automatic,2,2.8,66330.0
+Toyota,Innova,2017,96595,Diesel,Manual,3,3.8,14130.0
+Volkswagen,Polo,2019,79441,Petrol,Automatic,2,1.8,17980.0
+Maruti,Ertiga,2008,216793,Diesel,Manual,2,1.6,800.0
+Honda,Civic,2015,132784,Hybrid,Manual,2,1.7,9950.0
+Ford,Mustang,2024,24959,Petrol,Manual,2,3.0,25070.0
+Tesla,Model Y,2009,205287,Electric,Automatic,1,0.0,15980.0
+Toyota,RAV4,2011,187930,Hybrid,Manual,2,4.0,5400.0
+Honda,CR-V,2010,192153,Petrol,Manual,4,3.8,1250.0
+Honda,CR-V,2013,158592,Petrol,Manual,1,3.9,5370.0
+Toyota,RAV4,2009,193491,Petrol,Manual,1,1.9,800.0
+Ford,Fiesta,2023,32840,Diesel,Automatic,2,3.6,25440.0
+Honda,CR-V,2019,75164,Hybrid,Manual,1,1.6,17860.0
+Honda,Civic,2024,15758,Electric,Manual,2,0.0,28860.0
+Honda,Accord,2021,67290,Diesel,Automatic,1,3.2,22000.0
+Hyundai,Verna,2025,27171,Petrol,Automatic,1,2.7,27090.0
+Hyundai,i20,2015,133417,Electric,Automatic,1,0.0,7180.0
+Tesla,Model 3,2020,74579,Electric,Automatic,2,0.0,49920.0
+Tesla,Model Y,2018,82045,Electric,Automatic,3,0.0,42120.0
+Maruti,Ertiga,2016,115403,Petrol,Automatic,1,1.1,4680.0
+Toyota,RAV4,2015,135327,Hybrid,Automatic,3,3.2,9680.0
+Maruti,Baleno,2010,187331,Petrol,Manual,1,1.3,800.0
+Toyota,Innova,2021,57585,Hybrid,Automatic,2,3.3,22840.0
+BMW,3 Series,2010,190863,Petrol,Automatic,2,3.8,12140.0
+Honda,CR-V,2013,156471,Petrol,Automatic,2,1.2,4880.0
+Tesla,Model Y,2022,49438,Electric,Automatic,1,0.0,61370.0
+Ford,Mustang,2011,179069,Diesel,Automatic,1,3.7,3660.0
+Honda,Civic,2010,201258,Petrol,Automatic,1,2.2,2300.0
+Hyundai,Elantra,2023,26401,Electric,Manual,3,0.0,21800.0
+Volkswagen,Tiguan,2015,133802,Diesel,Automatic,2,2.2,10880.0
+Honda,Accord,2025,2670,Petrol,Automatic,3,3.0,30100.0
+Maruti,Baleno,2021,37252,Petrol,Automatic,1,2.6,15000.0
+Toyota,Corolla,2017,107244,Diesel,Manual,2,2.0,12020.0
+Maruti,Ertiga,2013,167905,Petrol,Manual,1,3.3,800.0
+Toyota,Innova,2019,87548,Diesel,Automatic,1,1.9,15450.0
+Tesla,Model 3,2009,215968,Electric,Manual,3,0.0,11130.0
+Toyota,Camry,2016,115366,Petrol,Manual,1,3.5,11080.0
+Maruti,Swift,2014,139248,Petrol,Manual,1,2.7,3020.0
+Honda,City,2023,35286,Petrol,Automatic,2,2.2,25500.0
+Volkswagen,Vento,2009,216514,Petrol,Automatic,1,2.5,1120.0
+Volkswagen,Passat,2019,78400,Petrol,Manual,1,1.3,15930.0
+Honda,CR-V,2011,185418,Diesel,Manual,1,2.5,1940.0
+BMW,3 Series,2010,180339,Diesel,Automatic,1,1.9,12780.0
+Volkswagen,Passat,2013,155374,Petrol,Automatic,3,2.8,6580.0
+Ford,EcoSport,2009,208187,Petrol,Automatic,3,1.9,800.0
+Volkswagen,Tiguan,2013,160132,Petrol,Automatic,3,2.2,6760.0
+Hyundai,Verna,2018,92986,Petrol,Automatic,4,1.5,10070.0
+Volkswagen,Passat,2017,116422,Diesel,Automatic,1,2.4,14460.0
+Honda,City,2017,117156,Petrol,Manual,1,3.8,12860.0
+Ford,Mustang,2008,220444,Petrol,Manual,1,2.4,800.0
+Ford,Mustang,2008,219682,Diesel,Automatic,2,1.2,800.0
+Ford,Mustang,2025,21467,Diesel,Automatic,2,2.8,27780.0
+Tesla,Model Y,2013,155778,Electric,Manual,3,0.0,22220.0
+Toyota,Corolla,2016,110681,Diesel,Manual,1,3.1,12200.0
+Ford,Focus,2023,34327,Petrol,Automatic,1,1.0,22890.0
+Tesla,Model 3,2009,216234,Electric,Automatic,2,0.0,12660.0
+Hyundai,Elantra,2009,216977,Diesel,Automatic,2,1.2,800.0
+Maruti,Swift,2025,19048,Petrol,Automatic,4,2.8,20940.0
+Tesla,Model 3,2020,71074,Electric,Automatic,1,0.0,50920.0
+Ford,Mustang,2012,166095,Diesel,Automatic,2,2.0,3400.0
+BMW,X1,2021,59332,Petrol,Manual,1,3.7,43890.0
+Volkswagen,Passat,2021,52669,Petrol,Manual,1,1.0,22690.0
+Volkswagen,Passat,2015,132984,Hybrid,Automatic,3,2.2,11730.0
+Honda,Civic,2012,165736,Petrol,Manual,1,1.5,2460.0
+Volkswagen,Vento,2018,91504,Diesel,Automatic,1,2.2,17680.0
+BMW,X3,2013,166785,Diesel,Automatic,2,1.4,16950.0
+Hyundai,i20,2016,125436,Electric,Automatic,2,0.0,9930.0
+Hyundai,Elantra,2022,45631,Diesel,Automatic,4,1.3,18260.0
+Honda,City,2018,104146,Petrol,Automatic,4,2.4,13390.0
+Volkswagen,Vento,2018,95980,Diesel,Automatic,2,1.8,15260.0
+Maruti,Swift,2017,99170,Petrol,Automatic,3,1.2,6060.0
+Volkswagen,Polo,2011,163796,Petrol,Automatic,3,1.1,3610.0
+Tesla,Model Y,2020,63789,Electric,Automatic,2,0.0,51770.0
+Ford,Mustang,2024,30545,Diesel,Manual,2,2.0,22850.0
+Ford,EcoSport,2008,199480,Diesel,Manual,1,1.3,800.0
+Tesla,Model 3,2013,150327,Electric,Manual,2,0.0,24980.0
+Maruti,Ertiga,2017,103840,Diesel,Manual,1,2.6,7030.0
+Honda,Accord,2008,220047,Petrol,Manual,1,1.2,800.0
+Toyota,RAV4,2025,20847,Hybrid,Automatic,2,1.2,30870.0
+Ford,Mustang,2021,61256,Petrol,Manual,3,2.1,17930.0
+BMW,3 Series,2014,153619,Hybrid,Automatic,1,2.4,22950.0
+Hyundai,Elantra,2011,184476,Diesel,Manual,1,2.2,800.0
+BMW,5 Series,2012,171189,Petrol,Automatic,2,2.0,15110.0
+Maruti,Swift,2019,82600,Electric,Manual,2,0.0,9110.0
+BMW,X3,2025,1658,Diesel,Automatic,1,1.1,66500.0
+Honda,City,2011,173878,Petrol,Manual,1,3.8,3890.0
+Honda,Civic,2023,34132,Hybrid,Manual,1,1.1,25660.0
+Maruti,Ertiga,2012,155644,Diesel,Automatic,2,1.2,800.0
+BMW,X1,2022,52439,Petrol,Automatic,1,3.6,50550.0
+BMW,X1,2010,192150,Petrol,Automatic,1,1.2,9760.0
+Volkswagen,Passat,2020,67879,Hybrid,Manual,3,3.3,21330.0
+Honda,Civic,2024,20363,Diesel,Manual,1,1.4,27630.0
+Honda,Accord,2023,37271,Diesel,Manual,2,1.1,23810.0
+Maruti,Swift,2018,87091,Diesel,Manual,1,2.2,10390.0
+Hyundai,Elantra,2008,220232,Petrol,Automatic,1,2.5,800.0
+BMW,3 Series,2025,767,Diesel,Automatic,3,1.2,68690.0
+Honda,City,2018,96898,Electric,Manual,2,0.0,14220.0
+Tesla,Model 3,2008,211220,Electric,Automatic,2,0.0,12360.0
+Hyundai,Elantra,2008,209635,Electric,Automatic,1,0.0,800.0
+Tesla,Model Y,2020,66661,Electric,Automatic,2,0.0,50610.0
+Ford,Mustang,2020,67345,Petrol,Manual,2,2.5,14890.0
+Volkswagen,Passat,2020,71172,Diesel,Automatic,2,2.7,20000.0
+Honda,CR-V,2022,50646,Petrol,Manual,1,3.1,24490.0
+BMW,3 Series,2015,128814,Diesel,Automatic,1,2.8,24960.0
+Toyota,Camry,2025,9482,Petrol,Automatic,1,1.3,30760.0
+Ford,EcoSport,2010,184885,Petrol,Manual,1,1.8,1200.0
+Toyota,Innova,2020,58334,Diesel,Manual,2,3.4,20380.0
+Toyota,Innova,2016,113344,Diesel,Manual,1,1.9,9870.0
+BMW,3 Series,2013,152890,Diesel,Manual,2,3.3,19600.0
+Toyota,Innova,2025,22695,Petrol,Automatic,2,3.8,33190.0
+Tesla,Model 3,2010,199915,Electric,Automatic,3,0.0,16050.0
+Volkswagen,Vento,2020,68819,Petrol,Automatic,2,2.0,19820.0
+Tesla,Model 3,2018,112398,Electric,Manual,1,0.0,40080.0
+Tesla,Model 3,2014,133203,Electric,Manual,4,0.0,25360.0
+Volkswagen,Polo,2021,58626,Petrol,Automatic,1,1.2,21990.0
+BMW,5 Series,2020,65483,Petrol,Automatic,1,1.6,42900.0
+Hyundai,Elantra,2012,161333,Petrol,Automatic,2,3.7,3550.0
+Hyundai,Verna,2019,71934,Hybrid,Automatic,1,2.5,15090.0
+Tesla,Model 3,2015,129124,Electric,Manual,2,0.0,31650.0
+BMW,3 Series,2014,147558,Hybrid,Automatic,3,3.0,21960.0
+Toyota,RAV4,2024,17586,Diesel,Manual,1,1.5,27100.0
+BMW,5 Series,2023,41851,Petrol,Automatic,3,1.9,54970.0
+Ford,EcoSport,2016,121843,Hybrid,Automatic,2,2.9,10340.0
+BMW,X3,2014,141194,Diesel,Automatic,1,3.5,24220.0
+BMW,3 Series,2025,10162,Petrol,Automatic,2,3.9,66430.0
+Ford,Mustang,2022,57745,Petrol,Automatic,1,3.6,22740.0
+Tesla,Model Y,2025,12581,Electric,Automatic,2,0.0,79480.0
+Tesla,Model 3,2010,192481,Electric,Automatic,4,0.0,15200.0
+Hyundai,i20,2020,61053,Hybrid,Manual,2,2.3,15480.0
+BMW,X1,2013,135046,Petrol,Manual,3,2.6,17340.0
+Hyundai,i20,2010,185260,Hybrid,Automatic,1,1.1,1550.0
+Hyundai,i20,2014,143977,Petrol,Automatic,3,2.0,4620.0
+Toyota,Corolla,2015,133031,Diesel,Automatic,2,1.8,7810.0
+Honda,City,2013,148609,Diesel,Automatic,2,1.9,6690.0
+BMW,5 Series,2018,102165,Diesel,Automatic,3,1.3,31950.0
+Honda,City,2025,22022,Petrol,Manual,1,2.3,30010.0
+Volkswagen,Polo,2017,107240,Hybrid,Automatic,2,1.1,14180.0
+Volkswagen,Passat,2025,13986,Hybrid,Automatic,4,3.6,34560.0
+Ford,Focus,2021,49286,Hybrid,Manual,1,1.2,19240.0
+Hyundai,Verna,2018,90221,Hybrid,Automatic,4,1.2,11350.0
+Volkswagen,Vento,2024,16129,Petrol,Automatic,1,1.1,31670.0
+Honda,Civic,2008,220689,Electric,Automatic,1,0.0,800.0
+BMW,5 Series,2015,132073,Petrol,Manual,1,3.4,25720.0
+Volkswagen,Passat,2014,161092,Diesel,Automatic,2,1.6,6090.0
+Toyota,Corolla,2019,76049,Diesel,Automatic,2,1.3,16500.0
+Honda,Accord,2020,66565,Petrol,Automatic,4,3.2,17810.0
+Hyundai,i20,2012,178518,Petrol,Automatic,1,2.9,2440.0
+Volkswagen,Polo,2009,209754,Diesel,Automatic,2,3.8,2850.0
+Toyota,Corolla,2021,69115,Diesel,Automatic,2,2.7,21340.0
+Hyundai,i20,2008,223831,Petrol,Manual,2,3.1,800.0
+Volkswagen,Vento,2024,5615,Petrol,Automatic,2,2.2,31430.0
+Toyota,RAV4,2008,210385,Hybrid,Automatic,1,2.6,1040.0
+Maruti,Ertiga,2008,215943,Petrol,Automatic,1,1.9,800.0
+Toyota,Corolla,2025,14556,Hybrid,Manual,3,2.7,33330.0
+BMW,3 Series,2025,1674,Diesel,Manual,3,1.3,65940.0
+Hyundai,Creta,2022,46077,Hybrid,Manual,1,3.2,20060.0
+Hyundai,Creta,2021,42430,Hybrid,Automatic,3,2.7,19590.0
+Toyota,Innova,2024,28052,Petrol,Automatic,4,3.4,28750.0
+Maruti,Dzire,2021,57338,Diesel,Automatic,1,2.2,15110.0
+Tesla,Model Y,2015,142603,Electric,Automatic,1,0.0,28650.0
+Toyota,Camry,2018,92259,Petrol,Automatic,1,1.3,13770.0
+Hyundai,i20,2018,114114,Diesel,Automatic,2,3.0,12470.0
+BMW,X3,2023,43682,Petrol,Manual,2,1.5,54000.0
+Ford,Fiesta,2010,189988,Diesel,Automatic,1,3.8,3790.0
+Maruti,Baleno,2020,80064,Hybrid,Manual,2,2.2,11190.0
+Volkswagen,Passat,2023,46998,Diesel,Manual,1,3.5,27720.0
+BMW,X1,2012,169242,Petrol,Manual,2,3.5,14540.0
+Maruti,Ertiga,2017,108394,Diesel,Automatic,1,1.2,7470.0
+Honda,Civic,2024,18440,Diesel,Automatic,1,3.1,30230.0
+BMW,5 Series,2011,182925,Diesel,Manual,1,2.0,12750.0
+Ford,EcoSport,2019,85943,Diesel,Automatic,1,3.4,14250.0
+Tesla,Model Y,2017,101917,Electric,Automatic,1,0.0,39730.0
+BMW,X3,2025,500,Petrol,Automatic,2,3.5,67570.0
+BMW,X3,2019,85106,Hybrid,Manual,1,2.0,37860.0
+Tesla,Model Y,2013,155200,Electric,Automatic,1,0.0,22750.0
+Tesla,Model Y,2019,84181,Electric,Manual,2,0.0,43540.0
+Tesla,Model Y,2018,84463,Electric,Automatic,1,0.0,40590.0
+Volkswagen,Passat,2014,139833,Petrol,Automatic,1,2.3,7400.0
+Honda,Civic,2025,9789,Petrol,Manual,1,3.3,31190.0
+Ford,Fiesta,2011,189597,Diesel,Manual,2,1.9,800.0
+Honda,City,2023,35821,Petrol,Automatic,3,2.8,25030.0
+Maruti,Baleno,2020,64360,Petrol,Manual,2,3.7,12360.0
+Hyundai,Elantra,2025,13882,Petrol,Automatic,3,2.7,26270.0
+Tesla,Model 3,2015,128301,Electric,Automatic,2,0.0,30610.0
+Ford,Fiesta,2020,71334,Petrol,Manual,2,2.2,16570.0
+Ford,EcoSport,2022,35699,Petrol,Automatic,2,1.1,20110.0
+BMW,3 Series,2023,32825,Petrol,Automatic,4,2.0,55000.0
+Volkswagen,Passat,2015,131529,Diesel,Manual,3,3.7,10070.0
+Hyundai,i20,2019,76725,Petrol,Automatic,4,1.6,12640.0
+Volkswagen,Vento,2020,71092,Diesel,Manual,1,3.1,21280.0
+Tesla,Model 3,2017,101887,Electric,Manual,1,0.0,36230.0
+Maruti,Dzire,2017,118808,Petrol,Automatic,4,2.1,6170.0
+Hyundai,i20,2010,194354,Diesel,Automatic,2,1.8,1470.0
+Maruti,Ertiga,2016,123404,Petrol,Manual,1,1.9,4390.0
+Toyota,RAV4,2024,31662,Petrol,Manual,1,2.8,28210.0
+Maruti,Dzire,2011,178055,Diesel,Automatic,2,3.0,800.0
+Volkswagen,Tiguan,2022,55130,Hybrid,Automatic,2,2.7,26790.0
+Volkswagen,Polo,2022,46212,Petrol,Automatic,2,3.1,24420.0
+Honda,Civic,2025,500,Diesel,Manual,3,1.6,31740.0
+Volkswagen,Vento,2022,48570,Electric,Manual,3,0.0,22690.0
+Ford,Fiesta,2020,79891,Petrol,Manual,1,1.7,14360.0
+Hyundai,i20,2011,179856,Petrol,Automatic,1,1.2,800.0
+Honda,Accord,2017,100222,Diesel,Automatic,1,1.1,13270.0
+Toyota,Corolla,2012,173403,Petrol,Manual,1,1.9,2880.0
+Honda,Civic,2020,82272,Diesel,Automatic,1,2.2,16390.0
+Maruti,Swift,2008,223782,Diesel,Automatic,1,2.4,800.0
+Volkswagen,Vento,2008,209649,Hybrid,Manual,1,2.3,1070.0
+Maruti,Swift,2019,90382,Petrol,Manual,3,1.0,5510.0
+Honda,City,2014,144247,Diesel,Automatic,2,3.2,7940.0
+BMW,X1,2025,500,Petrol,Automatic,1,3.9,69810.0
+BMW,5 Series,2019,79859,Electric,Manual,1,0.0,38010.0
+Honda,Civic,2019,85419,Petrol,Automatic,2,2.0,13890.0
+Hyundai,i20,2024,21623,Diesel,Manual,1,2.5,24390.0
+Tesla,Model Y,2025,9119,Electric,Automatic,1,0.0,80360.0
+Volkswagen,Vento,2009,185909,Petrol,Manual,3,1.7,800.0
+Volkswagen,Tiguan,2010,199044,Diesel,Automatic,1,3.7,4400.0
+Honda,City,2021,58942,Diesel,Manual,1,1.9,19880.0
+Hyundai,Creta,2012,168680,Diesel,Manual,2,2.6,3910.0
+Hyundai,Creta,2024,30079,Petrol,Automatic,1,3.0,26390.0
+Maruti,Baleno,2013,168852,Hybrid,Manual,3,2.3,800.0
+Tesla,Model 3,2010,187467,Electric,Manual,2,0.0,14130.0
+Tesla,Model Y,2011,172059,Electric,Manual,2,0.0,18660.0
+Tesla,Model Y,2016,109541,Electric,Manual,4,0.0,31030.0
+Ford,EcoSport,2010,184901,Petrol,Manual,1,2.3,1630.0
+BMW,X3,2021,50980,Electric,Manual,1,0.0,47870.0
+Toyota,Camry,2020,80373,Petrol,Manual,1,3.4,19130.0
+Ford,Mustang,2019,92671,Diesel,Automatic,3,1.5,14730.0
+Tesla,Model Y,2023,50330,Electric,Automatic,1,0.0,66200.0
+Honda,Accord,2009,189531,Petrol,Manual,3,1.4,800.0
+Hyundai,i20,2009,207233,Petrol,Automatic,1,3.3,800.0
+Honda,CR-V,2022,62871,Diesel,Automatic,1,2.6,24300.0
+Volkswagen,Vento,2013,140828,Petrol,Automatic,1,2.3,7730.0
+Hyundai,Creta,2008,240741,Petrol,Automatic,2,1.8,800.0
+BMW,X1,2014,140750,Electric,Automatic,1,0.0,22090.0
+Volkswagen,Passat,2009,226129,Hybrid,Automatic,3,3.6,2200.0
+Honda,City,2014,146567,Hybrid,Manual,1,3.1,8580.0
+Ford,Focus,2014,154643,Hybrid,Automatic,1,3.0,9050.0
+Volkswagen,Polo,2018,104653,Petrol,Manual,2,2.4,14180.0
+BMW,3 Series,2009,209397,Diesel,Automatic,1,3.7,11080.0
+Ford,Fiesta,2012,178043,Petrol,Automatic,1,1.9,3420.0
+Maruti,Dzire,2023,21750,Petrol,Automatic,1,3.0,16600.0
+Maruti,Baleno,2013,158486,Electric,Automatic,1,0.0,1490.0
+BMW,X3,2015,136774,Electric,Automatic,1,0.0,23270.0
+Honda,Accord,2023,40594,Hybrid,Manual,1,1.4,25530.0
+Maruti,Ertiga,2023,26743,Diesel,Automatic,2,1.8,16180.0
+Honda,Civic,2024,30744,Diesel,Automatic,1,2.1,29780.0
+Ford,Fiesta,2021,54458,Petrol,Automatic,2,2.0,18640.0
+BMW,X1,2013,161657,Diesel,Automatic,3,1.2,18190.0
+BMW,X3,2014,143617,Hybrid,Manual,1,3.9,23410.0
+Toyota,RAV4,2010,191728,Diesel,Manual,3,1.6,800.0
+Volkswagen,Vento,2010,197319,Hybrid,Manual,1,3.7,3550.0
+Volkswagen,Polo,2009,199938,Diesel,Automatic,1,4.0,1760.0
+Honda,Accord,2014,142730,Hybrid,Manual,1,3.6,10500.0
+Toyota,Corolla,2023,41262,Diesel,Automatic,2,1.9,25400.0
+Tesla,Model 3,2023,42675,Electric,Automatic,2,0.0,64400.0
+Ford,Focus,2012,158851,Petrol,Manual,1,1.5,2860.0
+Hyundai,Elantra,2025,27782,Petrol,Automatic,2,2.9,27020.0
+Volkswagen,Polo,2024,28006,Hybrid,Automatic,2,3.9,33010.0
+Ford,Fiesta,2014,136779,Petrol,Automatic,3,3.5,6240.0
+Hyundai,Elantra,2014,136916,Petrol,Manual,1,3.8,6720.0
+BMW,3 Series,2017,106980,Diesel,Manual,3,2.9,29990.0
+Maruti,Swift,2022,38662,Petrol,Automatic,1,1.3,15880.0
+Volkswagen,Passat,2018,88829,Diesel,Automatic,1,3.7,18450.0
+Volkswagen,Passat,2023,42819,Hybrid,Manual,4,3.7,27790.0
+Hyundai,Creta,2019,79942,Diesel,Automatic,2,2.6,14250.0
+Honda,CR-V,2010,190395,Petrol,Manual,1,2.5,800.0
+Ford,Focus,2014,141290,Hybrid,Automatic,1,1.4,6930.0
+Hyundai,Verna,2009,198139,Petrol,Manual,2,4.0,800.0
+Volkswagen,Polo,2009,208366,Diesel,Manual,4,2.4,800.0
+Maruti,Ertiga,2013,154272,Diesel,Automatic,2,2.9,3680.0
+Honda,Accord,2011,177238,Petrol,Manual,1,3.2,3620.0
+Hyundai,Creta,2015,136913,Hybrid,Automatic,2,2.0,6940.0
+Tesla,Model Y,2015,140145,Electric,Automatic,1,0.0,27690.0
+BMW,X1,2016,110759,Petrol,Automatic,1,2.3,27540.0
+BMW,3 Series,2024,27091,Petrol,Manual,1,2.5,61240.0
+Honda,Civic,2023,27481,Diesel,Automatic,1,3.6,27930.0
+Honda,Accord,2017,96858,Diesel,Automatic,1,1.7,13070.0
+Maruti,Baleno,2013,162249,Diesel,Automatic,1,1.4,1720.0
+Toyota,Corolla,2016,119635,Petrol,Manual,3,3.8,9960.0
+Honda,Accord,2010,197218,Diesel,Manual,1,3.9,1110.0
+Hyundai,Elantra,2012,171745,Hybrid,Manual,1,2.2,3340.0
+Hyundai,i20,2016,127180,Petrol,Manual,1,1.7,8000.0
+Maruti,Dzire,2017,110482,Hybrid,Manual,1,1.8,6870.0
+Honda,Accord,2015,136081,Petrol,Manual,1,2.9,9740.0
+Honda,Accord,2016,120510,Diesel,Manual,1,1.2,8430.0
+Toyota,RAV4,2015,127600,Petrol,Manual,2,3.9,10070.0
+BMW,3 Series,2018,99050,Petrol,Automatic,1,2.2,33870.0
+Ford,Mustang,2018,101782,Petrol,Manual,2,3.5,12540.0
+BMW,X3,2020,76278,Hybrid,Automatic,1,3.3,45060.0
+Honda,Accord,2016,121077,Petrol,Automatic,2,1.5,9490.0
+Ford,EcoSport,2019,86316,Diesel,Automatic,3,1.6,12880.0
+Tesla,Model Y,2008,231990,Electric,Manual,1,0.0,11770.0
+Hyundai,i20,2020,72916,Petrol,Automatic,1,2.3,15880.0
+Tesla,Model Y,2025,21474,Electric,Automatic,1,0.0,78740.0
+Volkswagen,Polo,2023,28044,Diesel,Automatic,1,1.5,28880.0
+Honda,Civic,2021,59087,Diesel,Manual,1,2.1,19280.0
+BMW,X3,2014,140453,Petrol,Automatic,2,2.8,21640.0
+Tesla,Model 3,2024,25640,Electric,Automatic,2,0.0,73260.0
+Toyota,Innova,2017,100923,Petrol,Automatic,1,1.9,12100.0
+Tesla,Model 3,2023,32299,Electric,Automatic,1,0.0,66760.0
+BMW,5 Series,2018,93898,Petrol,Manual,2,1.6,31040.0
+Hyundai,i20,2013,162051,Petrol,Automatic,1,3.2,3060.0
+Volkswagen,Polo,2021,57758,Diesel,Manual,1,1.8,23570.0
+Tesla,Model 3,2021,65441,Electric,Automatic,2,0.0,54780.0
+Honda,Civic,2016,126950,Diesel,Automatic,1,1.3,8960.0
+Ford,EcoSport,2018,80709,Electric,Automatic,1,0.0,14630.0
+Volkswagen,Tiguan,2012,163165,Petrol,Automatic,2,2.9,4920.0
+Maruti,Baleno,2013,138574,Diesel,Automatic,1,3.6,4170.0
+BMW,5 Series,2025,4218,Petrol,Automatic,2,2.5,67670.0
+Ford,EcoSport,2017,105791,Diesel,Manual,1,1.7,10580.0
+BMW,3 Series,2011,182491,Petrol,Automatic,2,1.9,11900.0
+Tesla,Model 3,2024,24356,Electric,Manual,2,0.0,72930.0
+Ford,Mustang,2011,180499,Diesel,Manual,1,1.3,2510.0
+Maruti,Ertiga,2024,22223,Petrol,Manual,1,1.3,17330.0
+Maruti,Baleno,2015,128264,Hybrid,Automatic,3,1.6,4280.0
+Hyundai,Elantra,2014,138453,Petrol,Automatic,3,1.8,4930.0
+Honda,Accord,2025,14675,Diesel,Automatic,1,3.8,34030.0
+Toyota,Corolla,2009,195780,Petrol,Manual,2,3.1,800.0
+Hyundai,Verna,2014,139853,Petrol,Automatic,2,3.7,7930.0
+Ford,Mustang,2022,58808,Petrol,Automatic,3,3.7,22190.0
+BMW,X1,2021,38690,Petrol,Automatic,1,1.6,46710.0
+Toyota,Innova,2021,55983,Petrol,Automatic,1,2.2,20160.0
+Ford,EcoSport,2022,63500,Hybrid,Automatic,1,2.4,19520.0
+Tesla,Model Y,2019,81675,Electric,Automatic,2,0.0,45190.0
+Maruti,Baleno,2016,124620,Diesel,Automatic,2,3.5,8030.0
+Volkswagen,Passat,2020,64662,Diesel,Automatic,2,3.6,22850.0
+Maruti,Ertiga,2017,112184,Diesel,Manual,1,3.6,7840.0
+Toyota,RAV4,2021,57644,Diesel,Manual,1,3.3,22990.0
+Maruti,Ertiga,2012,179027,Petrol,Manual,1,2.6,800.0
+Hyundai,Creta,2023,38185,Petrol,Manual,1,1.3,19230.0
+Maruti,Ertiga,2020,71081,Diesel,Manual,1,1.2,11150.0
+Toyota,Corolla,2018,89137,Petrol,Manual,1,2.2,13800.0
+Maruti,Ertiga,2019,92387,Petrol,Automatic,1,1.2,9300.0
+Maruti,Swift,2018,93699,Diesel,Manual,1,3.9,11340.0
+Honda,Civic,2020,59248,Diesel,Manual,1,2.4,18910.0
+Hyundai,Elantra,2022,51928,Petrol,Automatic,1,3.8,22000.0
+Tesla,Model Y,2020,76827,Electric,Automatic,1,0.0,50510.0
+Maruti,Swift,2020,69942,Diesel,Manual,2,2.7,10190.0
+BMW,X1,2012,178458,Electric,Automatic,2,0.0,17160.0
+Toyota,Camry,2019,78686,Petrol,Automatic,3,3.1,14990.0
+Ford,Fiesta,2025,9394,Hybrid,Manual,1,2.5,30440.0
+Toyota,Innova,2019,80976,Petrol,Manual,3,3.3,15300.0
+Volkswagen,Vento,2022,42457,Diesel,Automatic,1,2.3,26420.0
+Maruti,Swift,2025,1284,Petrol,Automatic,2,1.8,21060.0
+Toyota,Innova,2013,142132,Diesel,Automatic,1,3.2,8100.0
+Ford,Fiesta,2014,135144,Petrol,Automatic,1,2.8,8920.0
+Honda,City,2024,18882,Petrol,Automatic,2,1.7,28200.0
+Hyundai,Creta,2024,17865,Petrol,Automatic,3,3.3,25160.0
+Volkswagen,Passat,2017,124422,Petrol,Automatic,2,2.9,13990.0
+Tesla,Model Y,2019,80154,Electric,Manual,2,0.0,47290.0
+Ford,EcoSport,2013,166054,Petrol,Manual,1,1.8,3030.0
+BMW,5 Series,2014,141939,Petrol,Manual,1,3.3,21690.0
+Maruti,Dzire,2008,216722,Hybrid,Automatic,1,2.7,800.0
+BMW,X1,2017,118787,Hybrid,Manual,1,2.6,31780.0
+Honda,City,2011,176600,Petrol,Automatic,3,2.7,3710.0
+Maruti,Dzire,2013,162384,Petrol,Manual,3,2.4,800.0
+Ford,Mustang,2013,155686,Electric,Automatic,1,0.0,4180.0
+Volkswagen,Polo,2013,158184,Petrol,Automatic,2,1.0,3430.0
+Honda,Civic,2021,61874,Petrol,Automatic,2,2.2,21240.0
+Maruti,Swift,2011,163516,Petrol,Automatic,1,2.7,1990.0
+Hyundai,i20,2021,58701,Petrol,Automatic,3,2.5,16720.0
+Ford,Focus,2009,196656,Diesel,Manual,1,1.1,800.0
+Honda,Civic,2021,63485,Petrol,Manual,1,1.4,19730.0
+Hyundai,Elantra,2018,82326,Diesel,Automatic,3,2.6,13790.0
+Honda,Accord,2018,90933,Electric,Automatic,1,0.0,16200.0
+Toyota,Corolla,2012,161245,Petrol,Manual,1,2.5,4720.0
+Ford,Mustang,2023,41606,Diesel,Automatic,4,1.9,22820.0
+Maruti,Dzire,2019,75551,Diesel,Automatic,2,2.6,10830.0
+Honda,CR-V,2016,119184,Hybrid,Automatic,2,3.4,12140.0
+Volkswagen,Vento,2010,199187,Petrol,Automatic,1,3.7,2590.0
+Honda,City,2022,43624,Hybrid,Manual,1,1.8,23260.0
+Maruti,Baleno,2017,117068,Diesel,Automatic,1,3.4,7860.0
+BMW,X3,2011,188736,Petrol,Automatic,1,1.2,12110.0
+Volkswagen,Tiguan,2020,76594,Diesel,Automatic,2,1.1,19080.0
+BMW,3 Series,2024,28878,Petrol,Manual,1,3.4,59330.0
+Maruti,Ertiga,2022,62438,Petrol,Manual,1,2.8,14170.0
+Honda,Accord,2024,12030,Diesel,Automatic,1,3.5,30110.0
+Toyota,Innova,2011,156835,Petrol,Manual,1,1.4,2500.0
+Volkswagen,Polo,2013,149928,Petrol,Automatic,2,1.2,5010.0
+Ford,Fiesta,2012,177037,Petrol,Automatic,1,1.0,1950.0
+Ford,Focus,2017,113236,Petrol,Manual,1,1.7,9550.0
+Honda,CR-V,2008,223801,Diesel,Automatic,2,3.6,800.0
+Toyota,Innova,2022,51804,Hybrid,Automatic,1,1.3,22230.0
+Volkswagen,Passat,2016,114206,Petrol,Automatic,2,2.8,12450.0
+BMW,X1,2009,201222,Diesel,Automatic,1,3.6,12230.0
+Maruti,Ertiga,2019,81364,Petrol,Manual,4,1.2,8920.0
+Honda,Civic,2014,138552,Diesel,Automatic,2,3.8,7770.0
+Maruti,Ertiga,2008,209367,Diesel,Automatic,1,2.4,800.0
+Toyota,Innova,2023,37397,Petrol,Manual,2,2.1,23750.0
+BMW,X1,2024,14062,Diesel,Automatic,2,1.2,59850.0
+Toyota,RAV4,2023,39453,Diesel,Manual,1,2.6,26450.0
+Ford,Fiesta,2013,147466,Petrol,Manual,4,1.9,2920.0
+Honda,Civic,2022,58808,Diesel,Automatic,1,3.9,23430.0
+BMW,5 Series,2025,1354,Petrol,Manual,2,1.2,63420.0
+Honda,City,2023,28930,Petrol,Automatic,2,3.2,26960.0
+Toyota,Innova,2018,96498,Diesel,Manual,1,2.2,13350.0
+Honda,Accord,2023,48944,Petrol,Manual,1,2.0,23820.0
+Ford,Focus,2023,29886,Petrol,Manual,2,1.6,22760.0
+Volkswagen,Passat,2010,191507,Hybrid,Manual,2,2.5,4150.0
+BMW,5 Series,2022,49098,Diesel,Automatic,1,3.0,53250.0
+Tesla,Model Y,2015,137503,Electric,Automatic,3,0.0,28820.0
+Maruti,Baleno,2019,78419,Hybrid,Manual,1,2.1,10210.0
+Ford,Mustang,2015,130591,Petrol,Automatic,3,3.6,8400.0
+Ford,Focus,2016,125516,Petrol,Manual,2,2.5,8470.0
+Honda,City,2024,23902,Diesel,Manual,1,3.4,30880.0
+Toyota,Camry,2023,31742,Petrol,Automatic,1,3.6,27720.0
+Tesla,Model Y,2009,211995,Electric,Manual,2,0.0,12090.0
+Ford,Focus,2024,4925,Diesel,Automatic,4,2.9,27510.0
+Volkswagen,Passat,2021,52495,Hybrid,Automatic,1,2.7,25120.0
+Maruti,Ertiga,2019,88094,Petrol,Automatic,1,1.6,10000.0
+Hyundai,i20,2015,140423,Petrol,Manual,1,3.4,6840.0
+Maruti,Ertiga,2020,70183,Hybrid,Manual,3,2.7,12110.0
+Toyota,Camry,2010,197791,Diesel,Automatic,1,2.1,800.0
+Ford,Focus,2022,42032,Diesel,Manual,1,3.4,21500.0
+Volkswagen,Vento,2009,210002,Diesel,Manual,1,3.6,1000.0
+BMW,X3,2020,78065,Petrol,Automatic,1,3.6,41620.0
+Maruti,Baleno,2019,88806,Petrol,Automatic,2,1.1,7160.0
+Honda,Accord,2010,191491,Diesel,Manual,3,2.6,800.0
+Ford,EcoSport,2016,115003,Diesel,Manual,3,3.7,10460.0
+Tesla,Model 3,2022,44424,Electric,Automatic,2,0.0,61090.0
+Ford,Mustang,2009,201413,Petrol,Automatic,1,3.9,1230.0
+BMW,5 Series,2008,217555,Petrol,Automatic,1,1.8,8160.0
+Hyundai,Verna,2020,59837,Diesel,Automatic,1,1.3,16820.0
+Hyundai,Elantra,2008,225282,Petrol,Manual,1,1.7,800.0
+Toyota,Camry,2015,130823,Petrol,Automatic,2,2.6,7210.0
+BMW,X1,2012,168614,Hybrid,Automatic,3,3.4,16790.0
+Toyota,RAV4,2017,107629,Diesel,Manual,2,2.8,13750.0
+Honda,Accord,2008,219122,Petrol,Manual,1,2.4,800.0
+Maruti,Baleno,2014,149371,Diesel,Manual,1,2.7,4170.0
+Honda,CR-V,2010,185452,Diesel,Automatic,1,3.0,3170.0
+Hyundai,Verna,2009,181335,Petrol,Automatic,1,2.7,1980.0
+Honda,Accord,2025,10591,Diesel,Automatic,3,2.4,31650.0
+Hyundai,Creta,2020,67791,Electric,Manual,1,0.0,17120.0
+BMW,X3,2021,47303,Diesel,Manual,1,3.3,47510.0
+BMW,X3,2017,105663,Diesel,Automatic,1,3.7,32350.0
+Ford,Focus,2025,13436,Diesel,Manual,1,3.3,30500.0
+Tesla,Model Y,2025,19150,Electric,Automatic,1,0.0,79680.0
+Toyota,Corolla,2012,178041,Petrol,Automatic,1,1.5,2760.0
+Tesla,Model 3,2015,129828,Electric,Automatic,1,0.0,30730.0
+Toyota,Innova,2014,139652,Hybrid,Automatic,1,3.7,10070.0
+Tesla,Model 3,2016,104868,Electric,Automatic,2,0.0,35050.0
+Toyota,Corolla,2014,141254,Petrol,Automatic,2,3.6,6470.0
+Honda,Civic,2022,48513,Hybrid,Automatic,2,3.5,25270.0
+Maruti,Dzire,2014,146894,Hybrid,Manual,3,1.8,2910.0
+Maruti,Dzire,2017,115978,Petrol,Manual,1,2.0,5330.0
+Volkswagen,Vento,2012,150333,Petrol,Manual,1,3.9,6740.0
+Honda,CR-V,2014,137530,Petrol,Manual,2,4.0,9790.0
+Toyota,Camry,2020,72163,Petrol,Automatic,2,1.9,16590.0
+Volkswagen,Passat,2008,210228,Petrol,Automatic,2,2.8,800.0
+Ford,Focus,2018,94433,Petrol,Automatic,1,3.7,13250.0
+Hyundai,Elantra,2025,12235,Electric,Manual,1,0.0,27880.0
+Volkswagen,Passat,2013,148513,Diesel,Automatic,1,3.6,9260.0
+Hyundai,i20,2022,53580,Petrol,Manual,1,2.7,18480.0
+Tesla,Model Y,2016,130316,Electric,Manual,1,0.0,32660.0
+Toyota,Corolla,2018,110808,Petrol,Automatic,3,2.0,12450.0
+Toyota,RAV4,2011,181791,Petrol,Automatic,1,3.2,3270.0
+Volkswagen,Vento,2008,220983,Diesel,Manual,1,3.6,800.0
+Ford,Focus,2023,29751,Hybrid,Automatic,2,1.4,24330.0
+Volkswagen,Passat,2010,201167,Petrol,Manual,2,3.3,2810.0
+BMW,X1,2009,199224,Diesel,Manual,2,1.1,6680.0
+Maruti,Baleno,2022,45897,Diesel,Automatic,1,3.1,16900.0
+Toyota,Camry,2024,10254,Diesel,Automatic,1,3.0,29490.0
+Honda,CR-V,2024,25978,Petrol,Automatic,1,3.1,27390.0
+Ford,Mustang,2010,184876,Petrol,Manual,2,2.2,800.0
+BMW,X3,2011,172195,Diesel,Automatic,1,2.3,15540.0
+Ford,Mustang,2008,210001,Hybrid,Manual,1,2.9,800.0
+Hyundai,i20,2021,64584,Diesel,Automatic,2,1.5,17360.0
+BMW,X1,2016,112699,Diesel,Automatic,1,4.0,29840.0
+Hyundai,i20,2021,58178,Diesel,Manual,1,2.2,18140.0
+Toyota,Innova,2013,145937,Diesel,Manual,1,2.7,5490.0
+Toyota,Corolla,2017,108212,Petrol,Automatic,1,3.1,13240.0
+BMW,3 Series,2009,214060,Petrol,Automatic,1,2.2,9500.0
+BMW,X1,2025,20893,Petrol,Automatic,4,2.2,65310.0
+Hyundai,Creta,2012,173152,Petrol,Manual,1,2.0,1680.0
+Honda,Civic,2008,220519,Petrol,Manual,2,2.5,800.0
+Volkswagen,Passat,2017,106737,Petrol,Automatic,2,2.7,13630.0
+Tesla,Model Y,2021,52338,Electric,Automatic,3,0.0,56070.0
+Honda,City,2023,36008,Petrol,Manual,3,3.1,23720.0
+Volkswagen,Passat,2015,133092,Petrol,Manual,1,1.1,8430.0
+Hyundai,i20,2013,157358,Hybrid,Automatic,2,3.6,5640.0
+Toyota,RAV4,2012,193921,Petrol,Manual,3,3.2,3150.0
+Ford,Focus,2014,143130,Diesel,Automatic,2,1.4,5250.0
+Honda,CR-V,2011,181918,Diesel,Automatic,2,2.2,3380.0
+Toyota,Corolla,2016,109515,Diesel,Automatic,3,2.8,10950.0
+Hyundai,Creta,2016,127509,Electric,Automatic,1,0.0,8140.0
+BMW,X1,2008,219485,Hybrid,Automatic,3,3.4,9780.0
+Maruti,Dzire,2023,33430,Hybrid,Manual,1,3.2,17480.0
+Tesla,Model 3,2020,62579,Electric,Automatic,2,0.0,50920.0
+Toyota,Camry,2025,4594,Petrol,Manual,2,1.1,29600.0
+Tesla,Model Y,2021,57457,Electric,Automatic,1,0.0,55870.0
+BMW,3 Series,2017,94928,Diesel,Manual,1,3.1,31400.0
+Volkswagen,Vento,2011,181345,Diesel,Automatic,3,3.4,5420.0
+Hyundai,Elantra,2020,75708,Diesel,Manual,3,1.9,14760.0
+Maruti,Swift,2013,162005,Petrol,Automatic,1,3.3,3060.0
+BMW,X1,2021,65995,Hybrid,Automatic,2,1.9,46730.0
+Toyota,RAV4,2015,129077,Hybrid,Automatic,1,3.3,13750.0
+Ford,EcoSport,2024,36851,Diesel,Automatic,1,3.6,27500.0
+Ford,EcoSport,2008,207423,Diesel,Automatic,1,4.0,2120.0
+BMW,5 Series,2021,57170,Diesel,Automatic,1,2.0,46630.0
+Volkswagen,Passat,2021,58915,Petrol,Manual,4,2.7,22180.0
+Ford,Focus,2015,145490,Petrol,Automatic,1,3.4,7520.0
+Maruti,Ertiga,2018,97864,Petrol,Automatic,3,1.6,6580.0
+Hyundai,Elantra,2021,62205,Petrol,Automatic,4,2.1,16010.0
+Honda,Civic,2019,82761,Petrol,Automatic,3,3.7,16090.0
+Maruti,Swift,2017,111698,Diesel,Manual,1,2.2,5610.0
+Hyundai,i20,2014,137413,Diesel,Manual,2,2.5,5250.0
+BMW,5 Series,2008,222015,Petrol,Automatic,2,3.2,7140.0
+BMW,3 Series,2017,107867,Diesel,Manual,1,3.8,32380.0
+BMW,3 Series,2008,216939,Petrol,Manual,3,1.6,5950.0
+Hyundai,Creta,2013,150260,Petrol,Manual,1,3.2,4260.0
+Maruti,Baleno,2019,98414,Electric,Manual,1,0.0,8490.0
+Toyota,Innova,2012,163434,Diesel,Automatic,2,3.9,6380.0
+Honda,City,2014,149689,Diesel,Automatic,1,1.6,5290.0
+Honda,City,2011,171118,Petrol,Automatic,3,3.5,4310.0
+Maruti,Baleno,2016,119511,Diesel,Automatic,3,2.8,5410.0
+Ford,Fiesta,2023,38566,Petrol,Automatic,1,3.5,23690.0
+Ford,EcoSport,2012,163916,Petrol,Automatic,1,1.2,2310.0
+Tesla,Model Y,2019,74792,Electric,Automatic,1,0.0,46060.0
+Hyundai,Verna,2016,120705,Petrol,Automatic,2,3.0,9760.0
+Hyundai,Creta,2011,176916,Petrol,Automatic,2,2.7,1980.0
+BMW,5 Series,2010,184851,Petrol,Manual,1,2.5,10070.0
+Volkswagen,Tiguan,2020,71303,Diesel,Automatic,1,3.7,24100.0
+Honda,Civic,2020,63069,Diesel,Manual,3,1.3,16200.0
+Tesla,Model 3,2013,170642,Electric,Automatic,2,0.0,22390.0
+Toyota,Corolla,2020,82660,Petrol,Automatic,1,1.2,17990.0
+Ford,Focus,2011,173846,Diesel,Manual,1,3.2,3150.0
+Volkswagen,Polo,2022,69103,Petrol,Manual,1,2.4,24190.0
+Volkswagen,Passat,2017,113018,Diesel,Manual,1,1.5,13820.0
+Honda,City,2022,64280,Petrol,Automatic,3,1.5,21380.0
+Honda,Accord,2014,151108,Diesel,Manual,3,1.7,6890.0
+Maruti,Dzire,2010,198484,Hybrid,Automatic,2,1.6,800.0
+BMW,X1,2015,139345,Petrol,Automatic,1,3.0,24240.0
+Volkswagen,Polo,2019,84895,Diesel,Automatic,1,1.9,18770.0
+Honda,CR-V,2025,13008,Diesel,Manual,1,3.3,32960.0
+BMW,5 Series,2009,194083,Electric,Automatic,2,0.0,11300.0
+Volkswagen,Passat,2009,196968,Electric,Manual,1,0.0,2280.0
+Tesla,Model Y,2017,104067,Electric,Automatic,3,0.0,35810.0
+BMW,3 Series,2015,119534,Electric,Manual,2,0.0,26030.0
+Toyota,RAV4,2021,61165,Diesel,Manual,1,2.4,21910.0
+Honda,Accord,2022,43024,Petrol,Automatic,1,3.1,25110.0
+Maruti,Swift,2019,75172,Diesel,Automatic,2,2.0,10100.0
+Volkswagen,Tiguan,2011,179893,Petrol,Automatic,1,2.3,3640.0
+Honda,City,2009,202375,Petrol,Automatic,1,2.7,800.0
+Hyundai,Verna,2017,101432,Petrol,Automatic,1,1.3,9360.0
+Tesla,Model Y,2023,44902,Electric,Automatic,1,0.0,66100.0
+Maruti,Baleno,2020,72234,Petrol,Automatic,3,1.2,10470.0
+BMW,X3,2008,211257,Petrol,Automatic,4,3.7,9290.0
+Honda,City,2011,164465,Diesel,Automatic,4,3.0,3730.0
+Maruti,Ertiga,2009,204934,Diesel,Manual,1,2.9,800.0
+Ford,EcoSport,2016,117560,Petrol,Manual,3,1.1,6370.0
+Honda,Civic,2019,95858,Diesel,Automatic,1,2.2,15410.0
+Toyota,Corolla,2017,104372,Hybrid,Automatic,2,3.1,14500.0
+Maruti,Dzire,2022,52579,Petrol,Automatic,1,2.2,14280.0
+Tesla,Model 3,2009,205943,Electric,Automatic,1,0.0,13770.0
+Maruti,Dzire,2010,183007,Hybrid,Automatic,1,3.0,1840.0
+Toyota,Camry,2008,209871,Petrol,Automatic,1,3.8,800.0
+Honda,CR-V,2017,102345,Petrol,Manual,1,2.1,12210.0
+Tesla,Model Y,2020,66413,Electric,Manual,1,0.0,50240.0
+Ford,Focus,2025,9156,Petrol,Automatic,3,2.4,29540.0
+Volkswagen,Vento,2014,127430,Diesel,Manual,2,2.7,9990.0
+Honda,City,2019,80310,Diesel,Automatic,1,2.0,17310.0
+Honda,City,2017,110240,Hybrid,Automatic,1,1.3,11310.0
+Tesla,Model Y,2012,177480,Electric,Manual,2,0.0,18470.0
+Maruti,Baleno,2022,54386,Diesel,Manual,2,3.8,15860.0
+Hyundai,Creta,2025,10171,Petrol,Manual,1,1.6,25780.0
+Maruti,Dzire,2019,94443,Petrol,Automatic,2,2.0,7660.0
+Maruti,Dzire,2014,135904,Petrol,Automatic,1,1.4,3320.0
+BMW,3 Series,2009,201051,Petrol,Automatic,2,3.5,11280.0
+Hyundai,i20,2017,112631,Petrol,Automatic,2,2.9,10640.0
+Honda,Accord,2016,107083,Petrol,Automatic,1,2.8,11940.0
+Maruti,Baleno,2023,21992,Petrol,Automatic,1,2.8,18260.0
+Honda,CR-V,2010,191870,Hybrid,Automatic,1,3.1,4970.0
+Tesla,Model 3,2021,65157,Electric,Automatic,2,0.0,54010.0
+BMW,X3,2015,141743,Diesel,Automatic,1,3.4,25840.0
+Volkswagen,Passat,2015,142611,Petrol,Manual,1,1.4,9900.0
+Tesla,Model 3,2008,233144,Electric,Automatic,3,0.0,9470.0
+Ford,Mustang,2016,116299,Diesel,Automatic,3,2.4,10270.0
+Ford,Focus,2023,48753,Petrol,Automatic,1,3.4,23940.0
+Maruti,Dzire,2008,222488,Diesel,Automatic,1,1.9,800.0
+Ford,EcoSport,2010,198861,Petrol,Manual,1,3.5,800.0
+Volkswagen,Passat,2019,88775,Diesel,Manual,2,3.9,18770.0
+Ford,Mustang,2016,109253,Petrol,Automatic,3,2.1,8170.0
+Maruti,Baleno,2020,74138,Electric,Manual,1,0.0,12130.0
+Honda,City,2019,75278,Petrol,Automatic,1,3.3,17730.0
+Tesla,Model 3,2023,31941,Electric,Automatic,2,0.0,64520.0
+Honda,City,2013,149917,Petrol,Manual,1,2.8,5490.0
+Tesla,Model 3,2015,121596,Electric,Automatic,1,0.0,30670.0
+Volkswagen,Tiguan,2022,48501,Petrol,Automatic,1,2.8,25520.0
+Toyota,Camry,2021,65271,Hybrid,Manual,1,3.1,23090.0
+Volkswagen,Polo,2016,123584,Hybrid,Automatic,1,3.2,13940.0
+BMW,X1,2015,138913,Petrol,Automatic,1,1.0,20450.0
+Toyota,Innova,2025,14086,Petrol,Manual,2,2.6,31110.0
+Honda,Civic,2014,145150,Hybrid,Manual,3,3.2,8010.0
+Hyundai,i20,2014,144716,Diesel,Manual,3,3.6,5770.0
+Toyota,Innova,2009,199872,Hybrid,Automatic,1,1.9,940.0
+Maruti,Ertiga,2017,105352,Diesel,Automatic,1,3.9,9590.0
+Toyota,Corolla,2025,7997,Diesel,Automatic,1,2.1,29900.0
+BMW,X1,2019,93731,Petrol,Manual,1,2.3,34500.0
+Hyundai,i20,2015,120454,Hybrid,Manual,2,1.5,5770.0
+Hyundai,i20,2021,61786,Hybrid,Automatic,2,3.4,20680.0
+Ford,Mustang,2014,147503,Petrol,Automatic,1,3.9,7870.0
+BMW,3 Series,2018,109451,Diesel,Automatic,1,2.8,33680.0
+Ford,EcoSport,2016,126493,Petrol,Automatic,1,2.6,9620.0
+Honda,CR-V,2012,167404,Petrol,Manual,1,1.6,3570.0
+Maruti,Dzire,2025,8101,Petrol,Automatic,1,1.8,20230.0
+Ford,EcoSport,2016,117126,Petrol,Manual,2,3.4,9590.0
+Volkswagen,Tiguan,2010,198557,Electric,Manual,2,0.0,1770.0
+Ford,EcoSport,2012,181211,Petrol,Manual,3,3.6,2320.0
+Toyota,Innova,2022,44884,Petrol,Automatic,1,2.3,22620.0
+Honda,Accord,2021,60085,Hybrid,Automatic,3,1.1,19370.0
+Honda,CR-V,2014,147177,Petrol,Automatic,2,3.9,8080.0
+Ford,EcoSport,2010,189582,Hybrid,Automatic,1,2.3,3220.0
+Hyundai,i20,2016,113088,Diesel,Automatic,2,1.6,8390.0
+Ford,Mustang,2019,76291,Diesel,Manual,3,2.2,11490.0
+Honda,Civic,2009,203981,Petrol,Automatic,2,2.7,800.0
+Maruti,Swift,2022,71686,Diesel,Manual,1,1.5,13890.0
+Volkswagen,Vento,2024,27087,Diesel,Manual,1,2.8,30400.0
+Hyundai,Creta,2012,159030,Diesel,Automatic,1,2.9,2320.0
+Maruti,Swift,2008,216178,Petrol,Automatic,1,3.2,800.0
+Honda,CR-V,2009,219466,Diesel,Automatic,3,2.5,800.0
+Toyota,Innova,2009,207272,Petrol,Manual,1,1.6,800.0
+Tesla,Model Y,2018,89109,Electric,Manual,1,0.0,42010.0
+Tesla,Model 3,2014,135806,Electric,Automatic,1,0.0,27470.0
+Volkswagen,Passat,2010,192199,Petrol,Automatic,2,1.4,800.0
+Ford,Focus,2010,185876,Hybrid,Automatic,2,3.5,3910.0
+Maruti,Baleno,2010,191669,Petrol,Manual,1,3.0,800.0
+Hyundai,Verna,2018,93867,Electric,Automatic,1,0.0,12180.0
+BMW,X1,2014,158774,Diesel,Manual,1,1.3,19900.0
+Maruti,Ertiga,2021,56554,Petrol,Manual,2,2.7,13640.0
+Tesla,Model 3,2017,110058,Electric,Automatic,3,0.0,36210.0
+Toyota,Innova,2013,126427,Diesel,Manual,1,3.3,8040.0
+Hyundai,Elantra,2013,163031,Diesel,Automatic,1,3.3,5750.0
+Tesla,Model Y,2023,44845,Electric,Manual,1,0.0,65260.0
+Toyota,Corolla,2019,80661,Petrol,Automatic,1,2.9,15500.0
+Maruti,Ertiga,2015,117466,Diesel,Manual,2,3.5,4500.0
+BMW,X3,2019,89355,Diesel,Manual,1,1.9,38030.0
+Tesla,Model Y,2024,28252,Electric,Manual,1,0.0,70400.0
+Honda,CR-V,2011,173967,Diesel,Automatic,1,3.8,6930.0
+Maruti,Swift,2024,21673,Diesel,Automatic,1,2.7,19910.0
+Toyota,Camry,2014,148640,Petrol,Automatic,2,3.5,8340.0
+Tesla,Model 3,2025,15130,Electric,Automatic,1,0.0,78840.0
+Ford,Fiesta,2018,85966,Petrol,Manual,2,2.3,11650.0
+Toyota,Corolla,2022,55567,Electric,Automatic,1,0.0,24910.0
+Tesla,Model Y,2011,182540,Electric,Manual,1,0.0,17430.0
+Hyundai,i20,2016,103891,Petrol,Automatic,1,2.0,9500.0
+Hyundai,Elantra,2025,22772,Diesel,Automatic,2,4.0,29680.0
+Honda,City,2015,143941,Petrol,Automatic,1,3.6,10230.0
+Ford,Focus,2023,32742,Diesel,Automatic,1,2.3,25050.0
+Volkswagen,Vento,2013,150421,Diesel,Automatic,3,2.2,7080.0
+Honda,CR-V,2022,55821,Hybrid,Manual,1,1.6,22550.0
+BMW,X1,2020,78383,Petrol,Automatic,1,2.7,41500.0
+BMW,3 Series,2011,174928,Petrol,Automatic,2,1.6,12220.0
+Ford,Focus,2018,103872,Petrol,Automatic,2,2.7,13970.0
+Ford,EcoSport,2024,12122,Diesel,Automatic,1,3.1,27260.0
+Hyundai,Creta,2020,77855,Diesel,Manual,2,2.7,16260.0
+Tesla,Model Y,2021,61053,Electric,Automatic,1,0.0,57360.0
+BMW,X1,2011,169883,Diesel,Manual,4,1.3,12180.0
+Honda,CR-V,2012,174654,Petrol,Manual,2,2.6,3570.0
+Toyota,Innova,2016,112980,Diesel,Automatic,1,1.2,9370.0
+BMW,5 Series,2013,156821,Petrol,Automatic,1,3.6,19740.0
+Volkswagen,Passat,2017,104013,Hybrid,Automatic,1,1.1,15760.0
+Hyundai,Creta,2016,130688,Petrol,Automatic,2,2.9,6600.0
+Toyota,Innova,2015,146287,Petrol,Automatic,1,2.6,7800.0
+Hyundai,Elantra,2009,208165,Hybrid,Manual,2,1.9,800.0
+Ford,EcoSport,2022,48809,Hybrid,Automatic,1,1.8,19880.0
+BMW,X3,2022,48864,Petrol,Automatic,1,3.0,49930.0
+Tesla,Model 3,2009,210298,Electric,Automatic,1,0.0,14280.0
+Volkswagen,Vento,2020,65164,Petrol,Automatic,1,3.9,22030.0
+Tesla,Model 3,2025,19802,Electric,Manual,1,0.0,78790.0
+Hyundai,Elantra,2011,175801,Diesel,Automatic,3,3.4,1570.0
+Maruti,Swift,2020,67058,Petrol,Automatic,1,2.9,13310.0
+Tesla,Model Y,2019,83344,Electric,Automatic,2,0.0,46540.0
+BMW,X3,2008,229689,Hybrid,Automatic,3,1.7,7930.0
+Hyundai,i20,2021,75840,Petrol,Automatic,1,2.4,17670.0
+Honda,CR-V,2017,121917,Petrol,Automatic,1,2.1,11780.0
+Toyota,Corolla,2009,195033,Diesel,Automatic,1,1.5,800.0
+Ford,Focus,2017,110718,Petrol,Manual,1,3.8,10090.0
+Maruti,Ertiga,2024,21943,Hybrid,Automatic,1,1.9,20770.0
+Volkswagen,Vento,2012,178969,Petrol,Automatic,2,2.8,6410.0
+Tesla,Model Y,2020,56661,Electric,Manual,1,0.0,49290.0
+Toyota,Innova,2009,198175,Diesel,Automatic,4,3.5,800.0
+Hyundai,Elantra,2017,109958,Electric,Automatic,4,0.0,9570.0
+Ford,Fiesta,2008,195638,Petrol,Automatic,1,3.1,800.0
+Maruti,Dzire,2010,189400,Diesel,Automatic,1,2.6,800.0
+Ford,Fiesta,2015,113296,Diesel,Automatic,1,3.5,10940.0
+Ford,EcoSport,2018,107491,Petrol,Automatic,1,1.4,10830.0
+Hyundai,Verna,2023,39015,Petrol,Automatic,1,1.4,20350.0
+Hyundai,Elantra,2025,11444,Diesel,Automatic,3,2.5,28900.0
+Maruti,Swift,2021,49396,Petrol,Manual,1,3.3,14840.0
+Ford,Fiesta,2013,154927,Petrol,Automatic,2,3.1,4220.0
+Volkswagen,Passat,2023,40443,Diesel,Automatic,1,1.7,28290.0
+Tesla,Model 3,2014,155725,Electric,Automatic,1,0.0,25890.0
+Hyundai,Elantra,2024,29082,Petrol,Manual,2,1.3,22230.0
+Honda,Civic,2011,197948,Diesel,Automatic,2,3.9,3150.0
+Volkswagen,Vento,2008,213828,Diesel,Automatic,1,3.5,1190.0
+Tesla,Model Y,2012,167690,Electric,Manual,3,0.0,21140.0
+Volkswagen,Tiguan,2011,172796,Petrol,Manual,2,1.3,3490.0
+Tesla,Model 3,2024,13726,Electric,Automatic,2,0.0,72470.0
+Tesla,Model Y,2012,161922,Electric,Automatic,1,0.0,22190.0
+Tesla,Model 3,2022,48534,Electric,Manual,1,0.0,60990.0
+BMW,3 Series,2013,159763,Petrol,Automatic,3,3.3,20570.0
+Honda,CR-V,2018,88279,Diesel,Automatic,1,2.7,14270.0
+Tesla,Model 3,2008,216968,Electric,Manual,2,0.0,11990.0
+Maruti,Ertiga,2024,38368,Petrol,Manual,1,1.2,17130.0
+Honda,City,2009,215258,Electric,Automatic,1,0.0,1160.0
+Volkswagen,Passat,2020,87477,Diesel,Automatic,3,1.2,19280.0
+Volkswagen,Polo,2016,128417,Diesel,Manual,3,1.8,10280.0
+Honda,Accord,2014,140012,Petrol,Automatic,2,1.9,7120.0
+Maruti,Dzire,2024,14417,Petrol,Automatic,3,1.0,17430.0
+Volkswagen,Vento,2024,12757,Petrol,Manual,2,1.5,30250.0
+Toyota,Innova,2024,26227,Petrol,Manual,2,1.4,27340.0
+Maruti,Swift,2014,129754,Hybrid,Automatic,3,3.3,6980.0
+Ford,Focus,2023,32335,Petrol,Automatic,2,1.9,23350.0
+Toyota,Innova,2020,70028,Diesel,Automatic,1,2.2,18970.0
+Volkswagen,Vento,2023,28264,Petrol,Automatic,1,2.3,29930.0
+Tesla,Model Y,2023,32629,Electric,Manual,1,0.0,66710.0
+BMW,X1,2024,18933,Hybrid,Manual,1,2.4,64080.0
+Toyota,Corolla,2020,67672,Hybrid,Automatic,2,3.7,19300.0
+Volkswagen,Passat,2013,150186,Diesel,Automatic,1,3.1,8330.0
+Ford,Mustang,2017,126163,Petrol,Automatic,1,3.1,10930.0
+BMW,5 Series,2012,167476,Diesel,Manual,2,1.3,14090.0
+Maruti,Ertiga,2021,53035,Hybrid,Manual,2,1.9,13800.0
+BMW,X3,2018,103390,Diesel,Manual,1,2.4,34950.0
+Tesla,Model Y,2024,23487,Electric,Manual,4,0.0,69530.0
+Tesla,Model 3,2020,70511,Electric,Automatic,3,0.0,50450.0
+Tesla,Model 3,2018,85999,Electric,Automatic,1,0.0,42530.0
+Volkswagen,Passat,2019,72663,Petrol,Manual,1,3.5,17540.0
+Ford,EcoSport,2008,227122,Hybrid,Automatic,3,1.3,800.0
+Maruti,Baleno,2012,170266,Diesel,Automatic,1,3.0,3010.0
+Ford,Mustang,2008,200238,Petrol,Automatic,3,1.5,800.0
+Toyota,RAV4,2019,91779,Petrol,Manual,1,1.7,15580.0
+BMW,X3,2013,153926,Petrol,Manual,1,2.5,17340.0
+Hyundai,Creta,2015,137911,Diesel,Automatic,2,1.5,5420.0
+Maruti,Baleno,2017,117513,Petrol,Manual,3,2.5,6000.0
+Honda,City,2015,135170,Diesel,Manual,2,1.6,7720.0
+BMW,5 Series,2022,57029,Diesel,Automatic,3,2.3,48320.0
+Toyota,RAV4,2011,174874,Petrol,Manual,2,1.9,2010.0
+Ford,Focus,2010,196613,Hybrid,Automatic,1,3.0,3290.0
+Honda,CR-V,2013,158759,Petrol,Automatic,2,3.9,5030.0
+Tesla,Model Y,2022,53178,Electric,Automatic,1,0.0,60830.0
+Honda,City,2009,201257,Petrol,Automatic,2,1.4,800.0
+Honda,Civic,2019,82133,Petrol,Automatic,2,2.2,17450.0
+Honda,Accord,2011,180105,Diesel,Automatic,1,2.5,3010.0
+Toyota,Innova,2021,45876,Electric,Automatic,1,0.0,22230.0
+Ford,Focus,2024,32767,Petrol,Automatic,1,3.7,26200.0
+Hyundai,Elantra,2018,96242,Petrol,Manual,2,3.7,10790.0
+Maruti,Baleno,2023,41997,Petrol,Automatic,1,3.6,16320.0
+Maruti,Ertiga,2015,133574,Petrol,Automatic,2,1.4,2710.0
+Honda,Accord,2023,31513,Diesel,Manual,1,1.4,24630.0
+Ford,EcoSport,2019,97163,Petrol,Automatic,2,2.9,13750.0
+Ford,Fiesta,2015,142212,Petrol,Automatic,2,2.0,6660.0
+Maruti,Dzire,2020,61281,Hybrid,Automatic,2,2.7,15000.0
+Maruti,Ertiga,2017,112341,Petrol,Manual,1,3.2,7240.0
+Volkswagen,Polo,2022,58393,Hybrid,Manual,4,1.5,24550.0
+Honda,Civic,2018,98894,Petrol,Manual,2,1.8,14470.0
+Hyundai,i20,2011,182981,Petrol,Manual,2,3.3,1360.0
+Hyundai,i20,2015,132941,Diesel,Manual,1,1.8,4840.0
+Maruti,Ertiga,2013,149284,Hybrid,Automatic,1,3.3,4480.0
+Tesla,Model Y,2025,23352,Electric,Automatic,2,0.0,79040.0
+Honda,Civic,2011,178481,Petrol,Manual,1,1.9,2010.0
+BMW,X1,2014,132741,Diesel,Automatic,2,3.3,21950.0
+Maruti,Baleno,2023,37537,Hybrid,Automatic,1,2.1,19390.0
+Honda,CR-V,2022,54567,Hybrid,Manual,3,3.6,23320.0
+Honda,Accord,2017,116849,Diesel,Manual,1,2.8,12020.0
+Honda,CR-V,2014,149754,Hybrid,Automatic,3,3.6,9470.0
+Honda,CR-V,2020,79230,Petrol,Automatic,2,3.9,17530.0
+Volkswagen,Polo,2012,169154,Petrol,Manual,1,1.6,2290.0
+Honda,CR-V,2020,77802,Diesel,Automatic,2,3.5,20340.0
+Maruti,Dzire,2012,156732,Petrol,Automatic,1,2.7,1120.0
+Tesla,Model 3,2019,88791,Electric,Manual,2,0.0,45340.0
+Tesla,Model 3,2016,123295,Electric,Manual,1,0.0,33530.0
+Maruti,Dzire,2019,92687,Diesel,Automatic,1,1.5,9310.0
+Hyundai,Elantra,2024,14526,Petrol,Automatic,1,3.8,26430.0
+Hyundai,Verna,2022,50237,Petrol,Manual,2,2.6,19800.0
+Ford,Mustang,2009,202242,Hybrid,Automatic,1,1.9,800.0
+Volkswagen,Vento,2020,63740,Petrol,Automatic,1,3.5,22650.0
+BMW,X3,2022,47504,Petrol,Manual,2,3.8,51860.0
+Ford,EcoSport,2017,114881,Petrol,Manual,2,1.7,9710.0
+BMW,5 Series,2024,29041,Diesel,Automatic,1,1.9,62500.0
+Honda,City,2017,107288,Hybrid,Automatic,1,2.5,13670.0
+BMW,5 Series,2011,184739,Diesel,Automatic,2,1.7,13280.0
+Volkswagen,Vento,2022,32516,Petrol,Automatic,1,3.5,27050.0
+Hyundai,i20,2024,11397,Petrol,Automatic,2,3.2,25370.0
+Honda,Civic,2023,46040,Diesel,Automatic,2,3.7,27460.0
+Hyundai,i20,2015,122248,Diesel,Manual,2,2.3,8570.0
+Maruti,Baleno,2017,102487,Petrol,Manual,3,3.7,7650.0
+Ford,EcoSport,2024,18760,Hybrid,Automatic,2,3.6,27670.0
+Maruti,Swift,2024,36250,Petrol,Manual,2,1.7,17230.0
+Ford,EcoSport,2011,177427,Hybrid,Automatic,2,1.4,4220.0
+Honda,Civic,2023,49888,Electric,Automatic,1,0.0,26480.0
+Honda,CR-V,2022,50846,Diesel,Manual,3,3.5,23730.0
+BMW,3 Series,2013,149115,Petrol,Automatic,1,1.2,17650.0
+Toyota,Camry,2017,115527,Petrol,Manual,1,1.1,11020.0
+Toyota,Camry,2024,22492,Diesel,Manual,4,3.9,26820.0
+Volkswagen,Vento,2024,42757,Petrol,Manual,1,2.2,30270.0
+Maruti,Baleno,2022,40568,Petrol,Automatic,1,1.1,14210.0
+Volkswagen,Tiguan,2021,62500,Petrol,Automatic,4,1.0,20740.0
+Honda,Civic,2023,45673,Hybrid,Automatic,2,3.0,27210.0
+Volkswagen,Vento,2016,138678,Petrol,Manual,3,3.0,10030.0
+Volkswagen,Passat,2014,142621,Petrol,Automatic,2,3.3,9820.0
+Hyundai,Creta,2011,173455,Diesel,Manual,1,2.6,800.0
+Tesla,Model Y,2023,34952,Electric,Automatic,3,0.0,65070.0
+Honda,CR-V,2023,28627,Diesel,Manual,1,3.6,28740.0
+Toyota,Camry,2016,116680,Diesel,Manual,2,3.2,12400.0
+Ford,Mustang,2014,141471,Diesel,Manual,1,1.3,5850.0
+Tesla,Model 3,2016,120139,Electric,Manual,2,0.0,32360.0
+Hyundai,Elantra,2018,86592,Diesel,Automatic,2,2.8,13740.0
+Tesla,Model Y,2017,118603,Electric,Automatic,1,0.0,37910.0
+Hyundai,Verna,2024,30918,Petrol,Manual,2,2.9,23820.0
+BMW,X3,2008,208352,Diesel,Manual,3,3.6,7500.0
+BMW,3 Series,2009,199053,Diesel,Automatic,2,2.0,9090.0
+Ford,EcoSport,2010,186421,Diesel,Automatic,3,1.8,1410.0
+Hyundai,Creta,2019,75238,Petrol,Automatic,2,1.3,13010.0
+Toyota,Innova,2009,203172,Diesel,Manual,3,1.0,800.0
+Tesla,Model Y,2021,61990,Electric,Automatic,2,0.0,54620.0
+Toyota,Corolla,2008,214757,Hybrid,Manual,3,2.8,800.0
+Ford,Focus,2012,163412,Diesel,Manual,2,3.4,4050.0
+Tesla,Model Y,2022,54382,Electric,Automatic,4,0.0,60550.0
+Tesla,Model 3,2013,147886,Electric,Manual,2,0.0,23650.0
+Maruti,Dzire,2020,76183,Diesel,Manual,2,1.5,10790.0
+Maruti,Dzire,2022,55032,Hybrid,Automatic,3,1.7,14330.0
+Volkswagen,Polo,2019,86249,Hybrid,Manual,1,1.7,20000.0
+Volkswagen,Polo,2020,66959,Diesel,Manual,1,1.7,19370.0
+Volkswagen,Passat,2025,14110,Diesel,Automatic,1,3.4,35540.0
+Honda,Accord,2013,168031,Diesel,Manual,4,2.4,3330.0
+Hyundai,Elantra,2024,24309,Petrol,Automatic,1,2.7,25750.0
+Volkswagen,Passat,2021,53534,Electric,Automatic,2,0.0,23700.0
+Maruti,Baleno,2014,139232,Diesel,Manual,1,2.0,1230.0
+Tesla,Model Y,2008,213981,Electric,Automatic,2,0.0,11050.0
+Ford,Fiesta,2009,209456,Diesel,Automatic,2,1.8,800.0
+Toyota,RAV4,2022,64781,Petrol,Manual,2,1.2,20900.0
+Honda,City,2016,108461,Petrol,Automatic,4,2.8,11370.0
+Ford,EcoSport,2024,28898,Hybrid,Manual,2,1.5,23980.0
+Volkswagen,Tiguan,2020,67946,Petrol,Manual,1,2.7,20590.0
+Ford,EcoSport,2013,150732,Diesel,Automatic,1,3.2,5540.0
+Volkswagen,Vento,2011,181832,Electric,Manual,1,0.0,3380.0
+Honda,Accord,2021,51069,Diesel,Manual,3,3.8,21470.0
+Ford,Mustang,2013,149984,Hybrid,Manual,2,2.4,6890.0
+Toyota,Camry,2025,9199,Diesel,Manual,1,1.8,31790.0
+Maruti,Swift,2013,183019,Petrol,Automatic,4,3.7,1420.0
+Maruti,Dzire,2022,47285,Petrol,Manual,2,3.5,14720.0
+Toyota,RAV4,2024,17252,Petrol,Automatic,1,1.2,28860.0
+Toyota,RAV4,2015,122944,Hybrid,Automatic,1,1.7,9760.0
+BMW,X1,2022,66576,Diesel,Automatic,2,1.6,48670.0
+Maruti,Swift,2016,107836,Petrol,Automatic,2,3.1,4850.0
+Tesla,Model 3,2024,40000,Electric,Manual,1,0.0,70720.0
+Tesla,Model 3,2019,85725,Electric,Automatic,1,0.0,46100.0
+Ford,Focus,2013,144606,Diesel,Automatic,1,1.3,6700.0
+Toyota,RAV4,2012,159103,Electric,Automatic,2,0.0,4350.0
+BMW,X1,2016,103918,Petrol,Manual,2,2.8,26310.0
+Volkswagen,Passat,2019,84402,Petrol,Automatic,1,1.0,16810.0
+Volkswagen,Vento,2013,177097,Diesel,Automatic,1,1.9,7400.0
+Tesla,Model Y,2021,55339,Electric,Automatic,1,0.0,55280.0
+Ford,Mustang,2021,56427,Hybrid,Manual,3,1.0,16710.0
+Hyundai,i20,2012,168592,Petrol,Manual,1,3.3,3090.0
+Ford,Focus,2010,196466,Diesel,Automatic,1,2.7,800.0
+Honda,Accord,2016,109410,Diesel,Automatic,2,3.6,12180.0
+Volkswagen,Vento,2023,37448,Diesel,Automatic,2,3.4,29410.0
+Toyota,Innova,2011,178171,Hybrid,Automatic,1,2.7,4980.0
+Hyundai,Verna,2014,132337,Diesel,Automatic,2,2.7,6830.0
+Tesla,Model 3,2012,174967,Electric,Manual,2,0.0,20150.0
+Maruti,Dzire,2016,116069,Diesel,Manual,1,2.6,3690.0
+Maruti,Baleno,2016,119668,Diesel,Automatic,1,2.0,6320.0
+Toyota,RAV4,2012,154090,Diesel,Manual,2,3.5,5790.0
+Honda,Accord,2024,15537,Hybrid,Automatic,1,1.7,30370.0
+Toyota,Camry,2014,139600,Hybrid,Manual,1,3.3,8800.0
+Ford,EcoSport,2019,88907,Petrol,Manual,1,3.2,14470.0
+Toyota,Innova,2009,198905,Diesel,Manual,2,1.2,800.0
+Honda,City,2021,55271,Electric,Automatic,1,0.0,22480.0
+Hyundai,Creta,2010,193504,Petrol,Automatic,2,2.6,800.0
+Toyota,Innova,2015,127336,Diesel,Manual,3,1.7,8010.0
+Maruti,Baleno,2011,178880,Diesel,Manual,1,4.0,1440.0
+Honda,City,2009,207100,Petrol,Automatic,2,1.1,800.0
+Honda,CR-V,2018,108017,Diesel,Automatic,1,2.5,14490.0
+BMW,5 Series,2008,233714,Petrol,Automatic,3,3.6,6040.0
+Toyota,Corolla,2017,100231,Diesel,Automatic,2,1.5,12730.0
+Maruti,Dzire,2024,17216,Petrol,Automatic,2,1.4,17610.0
+Maruti,Baleno,2009,199263,Diesel,Automatic,1,1.6,800.0
+Maruti,Dzire,2022,45494,Electric,Manual,1,0.0,13000.0
+BMW,X1,2016,129192,Diesel,Automatic,1,3.5,28010.0
+Ford,Focus,2017,117789,Petrol,Automatic,1,2.1,9770.0
+Maruti,Ertiga,2023,31875,Hybrid,Automatic,1,1.9,18780.0
+Ford,Fiesta,2012,161112,Petrol,Manual,3,2.9,1950.0
+Volkswagen,Polo,2015,129920,Diesel,Automatic,1,3.4,11000.0
+Honda,Accord,2011,180459,Petrol,Manual,2,1.1,1220.0
+Volkswagen,Vento,2013,155248,Diesel,Automatic,3,1.9,7400.0
+Maruti,Baleno,2023,17164,Diesel,Automatic,2,3.4,19310.0
+Tesla,Model 3,2018,96523,Electric,Manual,2,0.0,41910.0
+Maruti,Baleno,2024,34311,Petrol,Automatic,1,1.6,17880.0
+Tesla,Model Y,2023,29014,Electric,Automatic,3,0.0,67080.0
+Ford,Fiesta,2021,58438,Hybrid,Manual,2,2.5,18760.0
+Hyundai,Verna,2011,174144,Petrol,Automatic,2,3.5,2140.0
+Tesla,Model Y,2019,80926,Electric,Manual,2,0.0,44280.0
+Toyota,Camry,2011,159928,Diesel,Automatic,3,1.7,2500.0
+Ford,Focus,2021,65441,Electric,Manual,2,0.0,17050.0
+Honda,City,2025,11913,Diesel,Automatic,1,1.3,31060.0
+Volkswagen,Vento,2008,213283,Diesel,Automatic,1,3.3,2320.0
+Tesla,Model 3,2014,152515,Electric,Manual,1,0.0,26210.0
+BMW,5 Series,2021,56166,Petrol,Automatic,3,3.9,48050.0
+Volkswagen,Passat,2018,93476,Hybrid,Automatic,3,3.0,16550.0
+BMW,X1,2012,169975,Diesel,Manual,2,1.6,13940.0
+Volkswagen,Polo,2018,93152,Petrol,Automatic,3,3.2,17770.0
+Hyundai,Creta,2011,177401,Diesel,Automatic,1,1.6,2430.0
+Hyundai,Verna,2012,160614,Electric,Manual,2,0.0,3520.0
+Volkswagen,Passat,2015,135388,Hybrid,Automatic,2,1.4,9010.0
+Honda,City,2018,98903,Hybrid,Automatic,1,2.5,16730.0
+BMW,5 Series,2025,12550,Petrol,Automatic,1,3.7,69290.0
+BMW,X1,2025,13559,Petrol,Automatic,1,3.5,67680.0
+Volkswagen,Polo,2008,228736,Electric,Manual,2,0.0,800.0
+Hyundai,Creta,2019,97954,Hybrid,Automatic,3,3.1,15160.0
+Honda,City,2016,115177,Petrol,Automatic,2,3.2,11870.0
+Tesla,Model 3,2012,173154,Electric,Automatic,1,0.0,21170.0
+Tesla,Model 3,2014,146220,Electric,Manual,1,0.0,26570.0
+Honda,Accord,2013,158450,Petrol,Automatic,4,2.3,4490.0
+Volkswagen,Passat,2009,205657,Petrol,Manual,4,2.0,800.0
+Maruti,Ertiga,2016,132443,Petrol,Automatic,1,3.3,6030.0
+Toyota,Corolla,2014,141126,Diesel,Manual,1,3.1,6160.0
+Tesla,Model 3,2011,182673,Electric,Manual,1,0.0,18110.0
+Maruti,Dzire,2022,25890,Petrol,Automatic,3,3.9,18570.0
+Hyundai,i20,2019,97029,Hybrid,Automatic,1,3.2,15670.0
+Volkswagen,Passat,2018,87063,Diesel,Automatic,3,3.3,15230.0
+Tesla,Model 3,2010,190739,Electric,Automatic,1,0.0,16710.0
+Honda,City,2017,106252,Diesel,Manual,1,2.9,12650.0
+Toyota,Camry,2016,107260,Petrol,Automatic,1,3.5,13670.0
+Volkswagen,Polo,2018,102993,Diesel,Manual,1,2.5,15820.0
+Maruti,Baleno,2021,53064,Petrol,Manual,3,3.2,13110.0
+Volkswagen,Passat,2017,96623,Diesel,Automatic,1,1.5,13700.0
+Maruti,Dzire,2016,107644,Diesel,Automatic,1,2.6,6360.0
+Honda,Accord,2016,115718,Diesel,Automatic,2,1.6,10290.0
+Volkswagen,Passat,2018,114925,Diesel,Manual,3,3.3,15210.0
+Honda,Accord,2012,159905,Hybrid,Automatic,2,3.0,6270.0
+BMW,X3,2020,65770,Petrol,Automatic,1,1.2,42950.0
+Honda,Accord,2013,162575,Diesel,Manual,1,2.9,5370.0
+Tesla,Model Y,2024,25709,Electric,Automatic,1,0.0,74040.0
+BMW,X1,2018,96013,Diesel,Automatic,2,2.0,33670.0
+Hyundai,Verna,2020,61653,Diesel,Automatic,3,2.7,15090.0
+Volkswagen,Polo,2024,30615,Hybrid,Manual,1,1.8,31150.0
+Toyota,RAV4,2019,73348,Petrol,Manual,1,2.9,17180.0
+Tesla,Model Y,2014,145055,Electric,Manual,1,0.0,25570.0
+Volkswagen,Tiguan,2020,78372,Petrol,Manual,1,1.4,18000.0
+Maruti,Ertiga,2013,157135,Diesel,Manual,1,2.8,1700.0
+Ford,Fiesta,2009,195298,Diesel,Automatic,2,1.6,800.0
+Hyundai,Creta,2011,177069,Diesel,Manual,1,2.5,1840.0
+Tesla,Model Y,2017,112027,Electric,Manual,2,0.0,36950.0
+Volkswagen,Polo,2024,16063,Diesel,Automatic,2,1.2,31310.0
+Maruti,Dzire,2008,209994,Petrol,Automatic,2,1.9,800.0
+Ford,Fiesta,2023,43624,Petrol,Manual,1,3.9,23490.0
+Ford,Mustang,2016,125336,Petrol,Automatic,2,1.4,6510.0
+Volkswagen,Tiguan,2014,140871,Diesel,Automatic,2,2.1,10020.0
+Volkswagen,Tiguan,2022,43143,Petrol,Automatic,1,2.7,25920.0
+Honda,Accord,2012,181076,Petrol,Automatic,1,1.7,2930.0
+Hyundai,Creta,2009,193309,Petrol,Manual,2,2.3,800.0
+Volkswagen,Tiguan,2009,213337,Petrol,Manual,2,1.8,800.0
+Volkswagen,Vento,2010,201575,Petrol,Automatic,1,3.5,2900.0
+Honda,Civic,2014,136439,Diesel,Automatic,1,1.2,7100.0
+Toyota,Corolla,2024,38376,Petrol,Automatic,1,1.8,28960.0
+BMW,5 Series,2008,212507,Hybrid,Automatic,1,3.0,11030.0
+Hyundai,i20,2012,165585,Petrol,Manual,4,2.9,1820.0
+Tesla,Model 3,2009,201166,Electric,Manual,4,0.0,11290.0
+Toyota,Camry,2010,195378,Hybrid,Automatic,1,2.2,1920.0
+Tesla,Model Y,2011,178606,Electric,Manual,2,0.0,16090.0
+Toyota,Innova,2014,154005,Petrol,Automatic,1,1.4,5050.0
+Volkswagen,Vento,2023,33534,Electric,Automatic,3,0.0,29000.0
+Hyundai,i20,2017,100568,Petrol,Automatic,3,2.8,11350.0
+Hyundai,Verna,2021,62614,Petrol,Automatic,1,2.7,18680.0
+Hyundai,i20,2025,14219,Diesel,Manual,1,1.3,25900.0
+Maruti,Ertiga,2008,224378,Hybrid,Manual,1,1.3,800.0
+Maruti,Swift,2016,110153,Diesel,Automatic,1,2.1,5230.0
+Volkswagen,Passat,2012,168953,Hybrid,Automatic,2,1.3,4920.0
+Tesla,Model Y,2022,50191,Electric,Automatic,1,0.0,60560.0
+Ford,Fiesta,2017,120903,Hybrid,Automatic,3,1.4,10970.0
+Honda,Accord,2022,44183,Diesel,Manual,1,3.6,24560.0
+Volkswagen,Passat,2014,145205,Electric,Automatic,1,0.0,10920.0
+Volkswagen,Polo,2015,125483,Petrol,Manual,1,1.1,8470.0
+Ford,Focus,2017,109991,Petrol,Automatic,1,2.3,10620.0
+Tesla,Model 3,2014,144790,Electric,Manual,1,0.0,26900.0
+Ford,Mustang,2014,130917,Petrol,Automatic,1,3.6,8140.0
+Ford,Mustang,2015,121967,Diesel,Automatic,3,3.4,8070.0
+Honda,Accord,2024,21073,Diesel,Manual,2,3.7,29330.0
+Toyota,Corolla,2010,193852,Petrol,Automatic,2,2.1,1250.0
+Maruti,Ertiga,2014,130326,Petrol,Manual,1,1.1,2470.0
+Volkswagen,Vento,2020,53198,Diesel,Manual,2,1.8,18880.0
+Tesla,Model 3,2018,104314,Electric,Automatic,3,0.0,41160.0
+Toyota,Innova,2015,124488,Electric,Automatic,1,0.0,11200.0
+Volkswagen,Vento,2011,174652,Diesel,Manual,2,3.9,3700.0
+BMW,X3,2025,22699,Petrol,Manual,1,2.6,65800.0
+Hyundai,Verna,2016,128746,Petrol,Manual,4,1.2,4280.0
+Maruti,Swift,2020,66388,Petrol,Manual,2,2.6,10300.0
+Toyota,Corolla,2009,197215,Hybrid,Manual,3,1.4,800.0
+Hyundai,i20,2016,124291,Petrol,Automatic,2,3.8,7920.0
+Toyota,RAV4,2014,131795,Petrol,Manual,4,2.7,8630.0
+Volkswagen,Tiguan,2009,203180,Petrol,Automatic,1,1.0,800.0
+Hyundai,Creta,2009,198182,Petrol,Manual,2,1.8,800.0
+Hyundai,Elantra,2010,193958,Petrol,Manual,1,1.4,800.0
+Volkswagen,Passat,2025,23964,Petrol,Automatic,2,1.9,34450.0
+Ford,Mustang,2024,20603,Petrol,Automatic,1,1.1,25490.0
+Tesla,Model 3,2024,27448,Electric,Automatic,1,0.0,73430.0
+Volkswagen,Polo,2008,209599,Hybrid,Manual,3,3.6,1340.0
+Tesla,Model 3,2023,40877,Electric,Automatic,4,0.0,65630.0
+Ford,Focus,2023,30076,Petrol,Manual,2,3.6,23420.0
+Hyundai,Verna,2020,79130,Diesel,Automatic,3,3.6,17380.0
+Hyundai,Elantra,2019,93582,Petrol,Automatic,2,2.3,13750.0
+Tesla,Model 3,2018,93721,Electric,Automatic,1,0.0,40920.0
+Maruti,Ertiga,2021,62720,Hybrid,Automatic,1,1.1,13340.0
+Hyundai,Creta,2014,154444,Diesel,Automatic,1,2.0,5600.0
+Volkswagen,Passat,2023,29732,Petrol,Automatic,2,3.5,31210.0
+BMW,X1,2015,131539,Hybrid,Manual,3,3.3,24710.0
+Maruti,Baleno,2014,152221,Diesel,Automatic,1,1.3,2870.0
+Honda,CR-V,2024,28873,Hybrid,Automatic,3,3.3,29810.0
+Volkswagen,Vento,2020,66635,Petrol,Automatic,2,3.5,22340.0
+Honda,Accord,2020,82654,Diesel,Automatic,2,3.1,19390.0
+Honda,CR-V,2023,44977,Petrol,Manual,3,3.4,25320.0
+Volkswagen,Passat,2024,15730,Petrol,Manual,3,3.9,31650.0
+Hyundai,Elantra,2008,212801,Diesel,Manual,1,2.5,800.0
+Toyota,Corolla,2020,66214,Petrol,Automatic,1,3.9,20730.0
+BMW,3 Series,2019,81502,Petrol,Automatic,1,3.6,39050.0
+Ford,Mustang,2012,170702,Hybrid,Automatic,1,1.3,4220.0
+Hyundai,Creta,2020,71771,Hybrid,Manual,1,3.1,16830.0
+Toyota,Innova,2014,144820,Petrol,Manual,2,3.7,8850.0
+Honda,Accord,2019,79949,Petrol,Manual,1,2.6,17090.0
+BMW,5 Series,2025,8368,Diesel,Manual,1,3.1,68460.0
+Volkswagen,Vento,2019,76176,Hybrid,Automatic,2,2.4,19340.0
+Volkswagen,Passat,2023,42362,Diesel,Automatic,3,2.1,26670.0
+Ford,EcoSport,2024,23480,Hybrid,Automatic,1,1.4,27520.0
+Tesla,Model 3,2015,135717,Electric,Automatic,2,0.0,29800.0
+Toyota,RAV4,2011,184036,Petrol,Automatic,1,1.1,2490.0
+Maruti,Ertiga,2014,151748,Diesel,Manual,2,3.2,3130.0
+Honda,City,2015,130817,Hybrid,Automatic,4,3.9,11820.0
+Maruti,Baleno,2022,41397,Petrol,Automatic,1,3.7,16360.0
+Honda,Accord,2013,150521,Petrol,Automatic,2,2.7,6040.0
+Ford,Fiesta,2010,199625,Petrol,Automatic,2,1.6,800.0
+Volkswagen,Vento,2014,140158,Electric,Automatic,1,0.0,9980.0
+Tesla,Model 3,2017,100590,Electric,Manual,2,0.0,35770.0
+Honda,CR-V,2016,108849,Diesel,Automatic,1,2.7,11750.0
+Maruti,Swift,2010,191031,Diesel,Automatic,1,3.9,1390.0
+Maruti,Dzire,2008,203941,Hybrid,Manual,1,3.8,800.0
+Hyundai,Elantra,2025,12650,Petrol,Automatic,2,2.0,26190.0
+Tesla,Model Y,2010,200236,Electric,Manual,2,0.0,16290.0
+Maruti,Swift,2016,129312,Diesel,Automatic,3,2.0,4110.0
+Ford,Fiesta,2024,11794,Diesel,Automatic,4,3.4,26410.0
+Ford,EcoSport,2009,193683,Diesel,Manual,1,3.2,800.0
+Volkswagen,Vento,2014,153871,Hybrid,Manual,1,3.5,9220.0
+Hyundai,Creta,2018,94530,Diesel,Automatic,4,3.0,12340.0
+Tesla,Model Y,2009,195285,Electric,Automatic,3,0.0,12730.0
+Maruti,Dzire,2017,109537,Electric,Automatic,1,0.0,7350.0
+Honda,Civic,2008,223076,Diesel,Manual,1,3.8,890.0
+Volkswagen,Tiguan,2015,130529,Petrol,Manual,1,2.1,8790.0
+Toyota,RAV4,2010,179590,Petrol,Automatic,1,2.3,3590.0
+Maruti,Baleno,2025,22018,Petrol,Automatic,1,2.8,22380.0
+Volkswagen,Polo,2015,151647,Diesel,Automatic,1,3.5,11330.0
